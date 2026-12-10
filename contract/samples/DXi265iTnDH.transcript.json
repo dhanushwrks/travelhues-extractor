@@ -1,0 +1,232 @@
+{
+  "source": "https://www.instagram.com/reel/DXi265iTnDH/?jplx=bjczM3AwMGl5dGpm",
+  "ok": true,
+  "timings": {
+    "download_s": 9.23,
+    "model_load_s": 4.81,
+    "transcribe_s": 21.68,
+    "real_time_factor": 0.217,
+    "total_s": 35.75
+  },
+  "meta": {
+    "title": "Video by valineandaditya",
+    "uploader": "Valine & Aditya - Travel and Love",
+    "description": "Out of 8 days in South Korea, we spent 6 days in Seoul and here’s a complete travel guide 🌸 \n\nDay 1 - Day 4 : Seoul \nDay 5- Day 6 - Busan \nDay 7 - Day 8 - Seoul\n\nThings to keep in mind: \n\n👉🏼 We booked the Nami island tour throug @klooktravel \n👉🏼 We planned the itinerary keeping in mind the areas nearby each other\n👉🏼 Each day we walked approx 15k steps so keep pack the most comfortable shoes\n\n.\n.\n.\n.\n.\n.\n.\n.\n[ south korea itinerary , Seoul itinerary , south korea trip , south korea travel , indian travel couple , south korea travel budget ]",
+    "duration": null
+  },
+  "model": "large-v3-turbo",
+  "language_requested": "auto",
+  "language_detected": "en",
+  "language_probability": 0.999,
+  "audio_duration_s": 100.06,
+  "speech_duration_s": 100.06,
+  "text": "If you are planning a trip to South Korea, then steal our 6insula Seoul itinerary. Day 1 start by visiting Byungbukong Palace, rent a handbook dress for free entry and cute pictures. Next, visit Bakchan Hanok Village which is a group of traditional Korean houses called Hanok. Now head towards Insarong Market. It's the best place to shop your souvenirs. It has cute tea houses, small cafes and fun activities. For Day 2, we booked Nami Island Tour which took a full day. Our trip started with Alpaca World Tour, then Rail Park Activity where we rode the rail bike across scenic beauty and ended our tour by taking a stroll at the Nami island. We made it more fun by adding ziplining and motorboat as a way to reach the island. Day 3 started at the Enseul Tower. The entry is free while you can still book the ticket for observatory to get the panoramic view of the city. We suggest doing a downhill hike to get the most beautiful naturistic view. From there we went to the Range Report Cafe which is a desert place that rains 24 into 7. Quite skippable honestly. End the day we're exploring the bustling streets of Hongdae for nightlife, shopping and dinner. Day 4 started with some breakfast at the Pain Peridou Cafe. You can stroll around the market for some shopping. Next stop is Gangnam Coex Mall for the very famous Taffy Library. Also get pictures clicked by the famous Gangnam style statue. Next we went to the Baskin-Jobbins workshop for cute dessert. Day 5 started in the afternoon with some lunch in the Exiondong Market. Great place for aesthetic cafes and shopping. Next we went for a naturistic stroll at the Chongachon Stream which is built right in the middle of the busy streets. Spent a relaxable evening there, grab some dinner and that's it. Day 6 started with breakfast at a bakery and yogurt bowl place. From there, we went to explore the perfume stores nearby. Ended the day by exploring the Myeongdong market. Shopped our hearts out because today was all about shopping. Had the last moment of the trip and that's it. Save and share this video with your travel partner.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.96,
+      "text": "If you are planning a trip to South Korea, then steal our 6insula Seoul itinerary.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 4.34,
+      "end": 8.94,
+      "text": "Day 1 start by visiting Byungbukong Palace, rent a handbook dress for free entry and cute pictures.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 9.26,
+      "end": 13.06,
+      "text": "Next, visit Bakchan Hanok Village which is a group of traditional Korean houses called Hanok.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 13.34,
+      "end": 16.72,
+      "text": "Now head towards Insarong Market. It's the best place to shop your souvenirs.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 16.98,
+      "end": 19.7,
+      "text": "It has cute tea houses, small cafes and fun activities.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 20.12,
+      "end": 22.72,
+      "text": "For Day 2, we booked Nami Island Tour which took a full day.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 22.96,
+      "end": 27.12,
+      "text": "Our trip started with Alpaca World Tour, then Rail Park Activity where we rode the rail bike",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 27.12,
+      "end": 30.7,
+      "text": "across scenic beauty and ended our tour by taking a stroll at the Nami island.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 31.0,
+      "end": 34.36,
+      "text": "We made it more fun by adding ziplining and motorboat as a way to reach the island.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 34.92,
+      "end": 36.56,
+      "text": "Day 3 started at the Enseul Tower.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 36.86,
+      "end": 39.46,
+      "text": "The entry is free while you can still book the ticket for observatory",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 39.46,
+      "end": 41.12,
+      "text": "to get the panoramic view of the city.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 41.52,
+      "end": 45.42,
+      "text": "We suggest doing a downhill hike to get the most beautiful naturistic view.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 45.7,
+      "end": 48.38,
+      "text": "From there we went to the Range Report Cafe which is a desert place",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 48.38,
+      "end": 50.06,
+      "text": "that rains 24 into 7.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 50.5,
+      "end": 51.52,
+      "text": "Quite skippable honestly.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 51.94,
+      "end": 54.28,
+      "text": "End the day we're exploring the bustling streets of Hongdae",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 54.28,
+      "end": 55.82,
+      "text": "for nightlife, shopping and dinner.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 56.34,
+      "end": 58.74,
+      "text": "Day 4 started with some breakfast at the Pain Peridou Cafe.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 59.04,
+      "end": 60.76,
+      "text": "You can stroll around the market for some shopping.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 61.12,
+      "end": 64.46,
+      "text": "Next stop is Gangnam Coex Mall for the very famous Taffy Library.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 65.06,
+      "end": 67.72,
+      "text": "Also get pictures clicked by the famous Gangnam style statue.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 68.08,
+      "end": 70.58,
+      "text": "Next we went to the Baskin-Jobbins workshop for cute dessert.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 70.94,
+      "end": 74.3,
+      "text": "Day 5 started in the afternoon with some lunch in the Exiondong Market.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 74.58,
+      "end": 76.28,
+      "text": "Great place for aesthetic cafes and shopping.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 76.64,
+      "end": 79.14,
+      "text": "Next we went for a naturistic stroll at the Chongachon Stream",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 79.14,
+      "end": 81.28,
+      "text": "which is built right in the middle of the busy streets.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 81.42,
+      "end": 84.64,
+      "text": "Spent a relaxable evening there, grab some dinner and that's it.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 84.64,
+      "end": 87.6,
+      "text": "Day 6 started with breakfast at a bakery and yogurt bowl place.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 87.86,
+      "end": 90.1,
+      "text": "From there, we went to explore the perfume stores nearby.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 90.42,
+      "end": 92.34,
+      "text": "Ended the day by exploring the Myeongdong market.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 92.52,
+      "end": 95.14,
+      "text": "Shopped our hearts out because today was all about shopping.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 95.56,
+      "end": 97.54,
+      "text": "Had the last moment of the trip and that's it.",
+      "no_speech_prob": 0.0
+    },
+    {
+      "start": 97.86,
+      "end": 99.78,
+      "text": "Save and share this video with your travel partner.",
+      "no_speech_prob": 0.0
+    }
+  ],
+  "peak_rss_mb": 2228.9,
+  "temp_deleted": true
+}

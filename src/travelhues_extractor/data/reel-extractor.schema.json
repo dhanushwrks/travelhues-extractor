@@ -1,0 +1,3565 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://travelhues.app/schemas/reel-extractor/1.1.json",
+  "title": "TravelHues reel extractor contract v1.1",
+  "description": "Top level validates a ReelExtraction. Other contracts: #/$defs/ExtractionRequest, JobStatus, JobEvent, ExtractorError.",
+  "$ref": "#/$defs/ReelExtraction",
+  "$defs": {
+    "Confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "LatLng": {
+      "type": "object",
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lng": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "lat",
+        "lng"
+      ]
+    },
+    "Money": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "per_person",
+            "per_group",
+            "per_night",
+            "per_ride",
+            "per_hour",
+            "flat",
+            "unspecified"
+          ]
+        },
+        "qualifier": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "approx",
+            "up_to",
+            "from",
+            "free"
+          ]
+        },
+        "raw_text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "amount",
+        "currency",
+        "unit",
+        "qualifier",
+        "raw_text"
+      ]
+    },
+    "Evidence": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "transcript",
+            "caption",
+            "ocr"
+          ]
+        },
+        "segment_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "Ids into inputs_used.transcript.segments or inputs_used.ocr.items; empty for caption."
+        },
+        "start_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "end_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quote": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Verbatim text from the source, 25 words or fewer."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "Server-side fuzzy match of quote against source text succeeded (>= 0.85)."
+        },
+        "match_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "segment_ids",
+        "start_s",
+        "end_s",
+        "quote",
+        "verified",
+        "match_score"
+      ]
+    },
+    "Warning": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "info",
+            "warn"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ]
+    },
+    "ErrorCode": {
+      "type": "string",
+      "enum": [
+        "unsupported_url",
+        "private_or_deleted",
+        "download_blocked",
+        "video_too_long",
+        "no_audio_track",
+        "no_speech",
+        "music_only",
+        "unsupported_language",
+        "stt_failed",
+        "ocr_failed",
+        "llm_failed",
+        "schema_validation_failed",
+        "no_places_found",
+        "places_quota_exceeded",
+        "places_unavailable",
+        "rate_limited",
+        "quota_exceeded",
+        "timeout",
+        "canceled",
+        "internal"
+      ]
+    },
+    "ExtractorError": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ErrorCode"
+        },
+        "message": {
+          "type": "string",
+          "description": "Developer-facing."
+        },
+        "user_message": {
+          "type": "string",
+          "description": "Safe to show in the app."
+        },
+        "stage": {
+          "type": "string",
+          "enum": [
+            "submit",
+            "fetching",
+            "transcribing",
+            "extracting",
+            "resolving",
+            "persisting"
+          ]
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "retry_after_s": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "needs_user_action": {
+          "type": "string",
+          "enum": [
+            "none",
+            "paste_caption",
+            "paste_transcript",
+            "upload_screen_recording",
+            "upload_video",
+            "change_url",
+            "retry_later"
+          ]
+        },
+        "details": {
+          "type": "object"
+        },
+        "trace_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "message",
+        "user_message",
+        "stage",
+        "retryable",
+        "needs_user_action"
+      ]
+    },
+    "ExtractionRequest": {
+      "type": "object",
+      "properties": {
+        "api_version": {
+          "const": "1"
+        },
+        "client_ref": {
+          "type": "string",
+          "description": "Caller's id, e.g. saved_reels.id."
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "platform_hint": {
+              "type": "string",
+              "enum": [
+                "instagram",
+                "tiktok",
+                "youtube",
+                "other"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "url"
+          ]
+        },
+        "input_overrides": {
+          "type": "object",
+          "properties": {
+            "caption": {
+              "type": "string"
+            },
+            "transcript_text": {
+              "type": "string"
+            },
+            "media": {
+              "type": "object",
+              "properties": {
+                "storage_bucket": {
+                  "type": "string"
+                },
+                "storage_path": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio",
+                    "screen_recording"
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "storage_bucket",
+                "storage_path",
+                "kind"
+              ]
+            },
+            "screenshots": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "storage_bucket": {
+                    "type": "string"
+                  },
+                  "storage_path": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "storage_bucket",
+                  "storage_path"
+                ]
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "context": {
+          "type": "object",
+          "properties": {
+            "trip_hint": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "destination_text": {
+                      "type": "string"
+                    },
+                    "country_code": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{2}$"
+                    },
+                    "center": {
+                      "$ref": "#/$defs/LatLng"
+                    },
+                    "days": {
+                      "type": "integer"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "destination_text"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "user_locale": {
+              "type": "string"
+            },
+            "home_country": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "options": {
+          "type": "object",
+          "properties": {
+            "languages": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "en",
+                  "hi"
+                ]
+              },
+              "description": "Languages to expect. Default [en,hi]."
+            },
+            "max_duration_s": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 600,
+              "default": 180
+            },
+            "stt": {
+              "type": "object",
+              "properties": {
+                "engine": {
+                  "type": "string",
+                  "enum": [
+                    "auto",
+                    "local_whisper",
+                    "groq_whisper",
+                    "gemini_transcribe"
+                  ]
+                },
+                "model": {
+                  "type": "string"
+                },
+                "escalate_on_low_confidence": {
+                  "type": "boolean",
+                  "default": true
+                }
+              },
+              "additionalProperties": false,
+              "required": []
+            },
+            "ocr": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "off",
+                "force"
+              ]
+            },
+            "llm": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "enum": [
+                    "gemini",
+                    "openai",
+                    "anthropic"
+                  ]
+                },
+                "model": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false,
+              "required": []
+            },
+            "resolve_places": {
+              "type": "boolean",
+              "default": true,
+              "description": "False = worker returns completeness=extracted and the API resolves."
+            },
+            "include_transcript_segments": {
+              "type": "boolean",
+              "default": true
+            },
+            "cache": {
+              "type": "string",
+              "enum": [
+                "use",
+                "refresh",
+                "bypass"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "callback": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "key_id": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "key_id"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "api_version",
+        "source"
+      ]
+    },
+    "JobState": {
+      "type": "string",
+      "enum": [
+        "queued",
+        "fetching",
+        "transcribing",
+        "extracting",
+        "resolving",
+        "ready",
+        "needs_input",
+        "failed",
+        "canceled"
+      ]
+    },
+    "JobStatus": {
+      "type": "object",
+      "properties": {
+        "job_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "client_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/JobState"
+        },
+        "stage_label": {
+          "type": "string"
+        },
+        "progress_percent": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "attempt": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "finished_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cache_hit": {
+          "type": "boolean"
+        },
+        "result_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "partial_counts": {
+          "type": "object",
+          "properties": {
+            "places": {
+              "type": "integer"
+            },
+            "resolved": {
+              "type": "integer"
+            },
+            "days": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExtractorError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "needs_input": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NeedsInput"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "job_id",
+        "state",
+        "progress_percent",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "NeedsInput": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string",
+          "enum": [
+            "no_speech",
+            "music_only",
+            "low_confidence",
+            "no_places_found",
+            "unsupported_language",
+            "caption_needed",
+            "destination_unclear",
+            "day_map_unclear"
+          ]
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "paste_caption",
+                  "paste_transcript",
+                  "upload_screen_recording",
+                  "upload_video",
+                  "confirm_destination",
+                  "retry_with_larger_model",
+                  "confirm_day_map",
+                  "edit_day_map"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "day_map": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/DayMapChoice"
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "Proposed reel_day -> trip_day mapping for confirm_day_map options."
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "label"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "reason",
+        "prompt",
+        "options"
+      ],
+      "description": "Blocking prompt when the job cannot finish without the user. Day-map confirmations are NOT blocking: they live in day_map.needs_input while outcome stays ok/partial."
+    },
+    "DayMapChoice": {
+      "type": "object",
+      "properties": {
+        "reel_day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "trip_day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "reel_day",
+        "trip_day"
+      ],
+      "description": "One proposed pairing; null on a side = that day has no counterpart."
+    },
+    "FoundIn": {
+      "type": "string",
+      "enum": [
+        "caption",
+        "transcript",
+        "ocr",
+        "multiple"
+      ]
+    },
+    "DayMapEntry": {
+      "type": "object",
+      "properties": {
+        "reel_day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Day number as spoken/shown in the reel. Null = a trip day the caption lists but the reel does not narrate (e.g. Busan days)."
+        },
+        "trip_day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Day number in the overall trip as laid out in the caption (or user trip). Null = no mapping."
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "City/area for that day, e.g. 'Seoul', 'Busan'."
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "same_numbering",
+            "caption_stated",
+            "transcript_stated",
+            "inferred_from_places",
+            "caption_only",
+            "user_confirmed",
+            "unknown"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "reel_day",
+        "trip_day",
+        "location",
+        "basis",
+        "confidence"
+      ]
+    },
+    "DayMap": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "consistent",
+            "needs_confirmation",
+            "confirmed"
+          ]
+        },
+        "reel_days_count": {
+          "type": "integer"
+        },
+        "trip_days_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DayMapEntry"
+          }
+        },
+        "needs_input": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NeedsInput"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Non-blocking confirmation hook (reason day_map_unclear) shown as a 'check the day mapping' card. Null once confirmed or when consistent."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reel_days_count",
+        "trip_days_count",
+        "entries",
+        "needs_input"
+      ],
+      "description": "Maps the reel's own day numbers to the trip day numbers in the caption. Added in 1.1."
+    },
+    "JobEventBody": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "job.queued"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "position": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "required": []
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "job.progress"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "$ref": "#/$defs/JobState"
+                },
+                "stage_label": {
+                  "type": "string"
+                },
+                "percent": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "state",
+                "percent"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "source.fetched"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "$ref": "#/$defs/Source"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "source"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "transcript.ready"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "engine": {
+                  "type": "string"
+                },
+                "model": {
+                  "type": "string"
+                },
+                "language": {
+                  "type": "string"
+                },
+                "word_count": {
+                  "type": "integer"
+                },
+                "speech_ratio": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "duration_ms": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "engine",
+                "model",
+                "language",
+                "word_count"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "ocr.ready"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "frames": {
+                  "type": "integer"
+                },
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false,
+              "required": []
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "reel_type.detected"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "reel_type": {
+                  "$ref": "#/$defs/ReelType"
+                },
+                "destination": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/Destination"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "reel_type"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "places.extracted"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "places": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "category": {
+                        "type": "string",
+                        "enum": [
+                          "stay",
+                          "food",
+                          "activity",
+                          "sightseeing",
+                          "shop"
+                        ]
+                      },
+                      "day": {
+                        "anyOf": [
+                          {
+                            "type": "integer"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "confidence": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "name",
+                      "category"
+                    ]
+                  }
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "places"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "place.resolved"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "place_ref": {
+                  "type": "string"
+                },
+                "resolution": {
+                  "$ref": "#/$defs/Resolution"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "place_ref",
+                "resolution"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "itinerary.ready"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "days": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "days"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "job.needs_input"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "needs_input": {
+                  "$ref": "#/$defs/NeedsInput"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "needs_input"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "job.completed"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "result_url": {
+                  "type": "string"
+                },
+                "summary": {
+                  "type": "object",
+                  "properties": {
+                    "places": {
+                      "type": "integer"
+                    },
+                    "days": {
+                      "type": "integer"
+                    },
+                    "warnings": {
+                      "type": "integer"
+                    },
+                    "cost_usd": {
+                      "type": "number"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": []
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result_url"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "job.failed"
+            },
+            "data": {
+              "type": "object",
+              "properties": {
+                "error": {
+                  "$ref": "#/$defs/ExtractorError"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "error"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "data"
+          ]
+        }
+      ]
+    },
+    "JobEvent": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "job_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Monotonic per job; consumers dedupe on (job_id, seq)."
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "body": {
+          "$ref": "#/$defs/JobEventBody"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "event_id",
+        "job_id",
+        "seq",
+        "at",
+        "body"
+      ]
+    },
+    "Source": {
+      "type": "object",
+      "properties": {
+        "platform": {
+          "type": "string",
+          "enum": [
+            "instagram",
+            "tiktok",
+            "youtube",
+            "other"
+          ]
+        },
+        "url": {
+          "type": "string"
+        },
+        "canonical_url": {
+          "type": "string"
+        },
+        "external_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "author": {
+          "type": "object",
+          "properties": {
+            "handle": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "display_name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "profile_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caption_chars": {
+          "type": "integer"
+        },
+        "caption_truncated": {
+          "type": "boolean",
+          "description": "True if the caption appears cut off (platform limit, 'more' marker, or storage cap)."
+        },
+        "hashtags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mentioned_accounts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "duration_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "languages": {
+          "type": "object",
+          "properties": {
+            "spoken": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "spoken_probability": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "caption": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "code_mixed": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "spoken",
+            "caption"
+          ]
+        },
+        "posted_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "thumbnail_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "thumbnail_expires_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "When the signed platform thumbnail_url stops working (e.g. Instagram CDN 'oe' param). Added in 1.1."
+        },
+        "thumbnail_storage_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Our stored copy of the thumbnail, e.g. 'reel-thumbnails/instagram/DXi265iTnDH.jpg' in Supabase Storage. Added in 1.1."
+        },
+        "location_tag": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "url",
+        "canonical_url",
+        "caption",
+        "caption_truncated",
+        "duration_s",
+        "languages"
+      ]
+    },
+    "TranscriptSegment": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "start_s": {
+          "type": "number"
+        },
+        "end_s": {
+          "type": "number"
+        },
+        "text": {
+          "type": "string"
+        },
+        "no_speech_prob": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "start_s",
+        "end_s",
+        "text"
+      ]
+    },
+    "InputsUsed": {
+      "type": "object",
+      "properties": {
+        "transcript": {
+          "type": "object",
+          "properties": {
+            "used": {
+              "type": "boolean"
+            },
+            "engine": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "model": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "engine_version": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "language": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "language_probability": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "speech_ratio": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "word_count": {
+              "type": "integer"
+            },
+            "mean_segment_confidence": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "confidence": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Blended heuristic: language prob, speech ratio, segment confidence, share of proper nouns that look garbled."
+            },
+            "confidence_basis": {
+              "type": "string"
+            },
+            "escalated": {
+              "type": "boolean"
+            },
+            "segments": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/TranscriptSegment"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "used",
+            "engine",
+            "model",
+            "language",
+            "confidence",
+            "segments"
+          ]
+        },
+        "caption": {
+          "type": "object",
+          "properties": {
+            "used": {
+              "type": "boolean"
+            },
+            "chars": {
+              "type": "integer"
+            },
+            "confidence": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "role": {
+              "type": "string",
+              "enum": [
+                "primary",
+                "name_correction",
+                "context",
+                "unused"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "used",
+            "chars",
+            "confidence",
+            "role"
+          ]
+        },
+        "ocr": {
+          "type": "object",
+          "properties": {
+            "used": {
+              "type": "boolean"
+            },
+            "frames_analyzed": {
+              "type": "integer"
+            },
+            "engine": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "confidence": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "at_s": {
+                    "type": "number"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "at_s",
+                  "text"
+                ]
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "used",
+            "frames_analyzed",
+            "confidence"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "transcript",
+        "caption",
+        "ocr"
+      ]
+    },
+    "ReelType": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "day_itinerary",
+            "listicle",
+            "single_place",
+            "food_crawl",
+            "hotel_review",
+            "tips_only",
+            "vlog",
+            "transport_guide",
+            "other"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "confidence"
+      ]
+    },
+    "Destination": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "country_code": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        },
+        "resolution": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Resolution"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "country_code",
+        "confidence",
+        "evidence"
+      ]
+    },
+    "Resolution": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "resolved",
+            "ambiguous",
+            "unresolved",
+            "skipped",
+            "error"
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "alias_cache",
+                "creator_spots",
+                "google_text_search",
+                "user_confirmed"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "place_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Google place id (Places API New). The only Google field that may be stored indefinitely."
+        },
+        "match_confidence": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "formatted_address": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Display-only. Do not persist."
+        },
+        "location": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LatLng"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "location_expires_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "place_id": {
+                "type": "string"
+              },
+              "formatted_address": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "location": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/LatLng"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "match_confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "rank": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "place_id",
+              "match_confidence",
+              "rank"
+            ]
+          }
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "text_query": {
+                  "type": "string"
+                },
+                "location_bias": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "center": {
+                          "$ref": "#/$defs/LatLng"
+                        },
+                        "radius_m": {
+                          "type": "integer"
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "center",
+                        "radius_m"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "included_type": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "language": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "text_query"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "resolved_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "source",
+        "place_id",
+        "match_confidence",
+        "formatted_address",
+        "location",
+        "candidates"
+      ]
+    },
+    "Place": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^p[0-9]+$"
+        },
+        "name": {
+          "type": "object",
+          "properties": {
+            "as_said": {
+              "type": "string"
+            },
+            "normalized": {
+              "type": "string"
+            },
+            "aliases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "as_said",
+            "normalized",
+            "aliases"
+          ]
+        },
+        "name_source": {
+          "type": "string",
+          "enum": [
+            "spoken",
+            "caption",
+            "caption_corrected",
+            "llm_corrected",
+            "knowledge_expanded",
+            "ocr"
+          ],
+          "description": "spoken/caption/ocr = used as heard/written. caption_corrected = misheard name fixed using the caption. llm_corrected = misheard name fixed by the model from general knowledge (no caption support). knowledge_expanded = name broadened/qualified, e.g. 'Alpaca World' -> 'Alpaca World (Hongcheon)'. (1.1: llm_corrected added; knowledge_expanded narrowed to broadening.)"
+        },
+        "found_in": {
+          "$ref": "#/$defs/FoundIn",
+          "description": "Which input(s) mention this place. 'multiple' = more than one of caption/transcript/ocr. Added in 1.1."
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "stay",
+            "food",
+            "activity",
+            "sightseeing",
+            "shop"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "description": "Free slug: palace, village, park, library, shopping_district, chain_store, neighbourhood, viewpoint, cafe..."
+        },
+        "area_hint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "is_chain": {
+          "type": "boolean"
+        },
+        "mention_count": {
+          "type": "integer"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1
+        },
+        "confidence": {
+          "type": "object",
+          "properties": {
+            "extraction": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "evidence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "resolution": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "overall": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "band": {
+              "type": "string",
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ],
+              "description": "high >= 0.70, medium >= 0.45, else low; capped at medium when resolution is ambiguous/unresolved or name_source is knowledge_expanded or llm_corrected."
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "extraction",
+            "evidence",
+            "resolution",
+            "overall",
+            "band"
+          ]
+        },
+        "resolution": {
+          "$ref": "#/$defs/Resolution"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "name_source",
+        "found_in",
+        "category",
+        "kind",
+        "area_hint",
+        "day",
+        "is_chain",
+        "mention_count",
+        "evidence",
+        "confidence",
+        "resolution"
+      ]
+    },
+    "Activity": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^a[0-9]+$"
+        },
+        "place_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^p[0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "time_of_day": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "early_morning",
+                "morning",
+                "afternoon",
+                "evening",
+                "night",
+                "any"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duration_minutes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cost": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Money"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        },
+        "found_in": {
+          "$ref": "#/$defs/FoundIn"
+        },
+        "unresolved_mention_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^m[0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Set when place_id is null because the place is unnamed/unclear; points to unresolved_mentions[].id. Added in 1.1."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "place_id",
+        "text",
+        "kind",
+        "day",
+        "time_of_day",
+        "confidence",
+        "evidence",
+        "found_in"
+      ]
+    },
+    "ItineraryBlock": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^b[0-9]+$",
+          "description": "Block id, unique within the extraction (b1, b2 ...). Added in 1.1."
+        },
+        "order": {
+          "type": "integer"
+        },
+        "time_of_day": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "early_morning",
+                "morning",
+                "afternoon",
+                "evening",
+                "night",
+                "any"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "time_hint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "place_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^p[0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "activity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^a[0-9]+$"
+          }
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "stated",
+            "inferred"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        },
+        "unresolved_mention_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^m[0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Set when the block has no place_id; points to unresolved_mentions[].id. Added in 1.1."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "time_of_day",
+        "place_id",
+        "activity_ids",
+        "basis"
+      ]
+    },
+    "ItineraryDay": {
+      "type": "object",
+      "properties": {
+        "day": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "area_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "summary": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ItineraryBlock"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "day",
+        "title",
+        "blocks"
+      ]
+    },
+    "Itinerary": {
+      "type": "object",
+      "properties": {
+        "structure": {
+          "type": "string",
+          "enum": [
+            "explicit_days",
+            "implied_order",
+            "none"
+          ]
+        },
+        "days_count": {
+          "type": "integer"
+        },
+        "days": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ItineraryDay"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "structure",
+        "days_count",
+        "days"
+      ]
+    },
+    "Commute": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^c[0-9]+$"
+        },
+        "from": {
+          "type": "object",
+          "properties": {
+            "place_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "text": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "place_id",
+            "text"
+          ]
+        },
+        "to": {
+          "type": "object",
+          "properties": {
+            "place_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "text": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "place_id",
+            "text"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "between_places",
+            "within_area",
+            "inter_city",
+            "airport_transfer",
+            "general"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "walk",
+            "bike",
+            "auto_rickshaw",
+            "taxi",
+            "bus",
+            "train",
+            "metro",
+            "ferry",
+            "boat",
+            "cable_car",
+            "zipline",
+            "flight",
+            "self_drive",
+            "other"
+          ]
+        },
+        "duration_minutes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duration_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "distance_m": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cost": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Money"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "reel",
+            "routing_engine"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "from",
+        "to",
+        "kind",
+        "mode",
+        "source",
+        "evidence"
+      ]
+    },
+    "Tip": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^t[0-9]+$"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "trip",
+            "day",
+            "place"
+          ]
+        },
+        "place_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "timing",
+            "crowd",
+            "money",
+            "safety",
+            "booking",
+            "transport",
+            "food",
+            "etiquette",
+            "packing",
+            "photo",
+            "planning",
+            "other"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "scope",
+        "place_id",
+        "day",
+        "category",
+        "text",
+        "confidence",
+        "evidence"
+      ]
+    },
+    "Cost": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^k[0-9]+$"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "trip",
+            "day",
+            "place",
+            "activity"
+          ]
+        },
+        "place_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "activity_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "item": {
+          "type": "string"
+        },
+        "money": {
+          "$ref": "#/$defs/Money"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "scope",
+        "item",
+        "money",
+        "evidence"
+      ]
+    },
+    "BestTime": {
+      "type": "object",
+      "properties": {
+        "season": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "months": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          }
+        },
+        "time_of_day": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "early_morning",
+                "morning",
+                "afternoon",
+                "evening",
+                "night",
+                "any"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "season",
+        "months",
+        "note",
+        "evidence"
+      ]
+    },
+    "Groupings": {
+      "type": "object",
+      "properties": {
+        "by_day": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "day": {
+                "type": "integer"
+              },
+              "place_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "day",
+              "place_ids"
+            ]
+          }
+        },
+        "by_area": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "area_key": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "basis": {
+                "type": "string",
+                "enum": [
+                  "reel_stated",
+                  "spatial_cluster"
+                ]
+              },
+              "place_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "area_key",
+              "label",
+              "basis",
+              "place_ids"
+            ]
+          }
+        },
+        "by_category": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "category": {
+                "type": "string",
+                "enum": [
+                  "stay",
+                  "food",
+                  "activity",
+                  "sightseeing",
+                  "shop"
+                ]
+              },
+              "place_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "category",
+              "place_ids"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "by_day",
+        "by_area",
+        "by_category"
+      ]
+    },
+    "UnresolvedMention": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^m[0-9]+$"
+        },
+        "raw_text": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "ambiguous",
+            "garbled",
+            "not_a_place",
+            "too_generic",
+            "unknown"
+          ]
+        },
+        "hint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          }
+        },
+        "day": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Reel day the mention belongs to. Added in 1.1."
+        },
+        "activity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^a[0-9]+$"
+          },
+          "description": "Activities that use this unnamed/unclear mention. Added in 1.1."
+        },
+        "block_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^b[0-9]+$"
+          },
+          "description": "Itinerary blocks that use this mention. Added in 1.1."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "raw_text",
+        "reason",
+        "evidence",
+        "day",
+        "activity_ids",
+        "block_ids"
+      ]
+    },
+    "Usage": {
+      "type": "object",
+      "properties": {
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stage": {
+                "type": "string",
+                "enum": [
+                  "fetching",
+                  "transcribing",
+                  "ocr",
+                  "extracting",
+                  "resolving"
+                ]
+              },
+              "provider": {
+                "type": "string"
+              },
+              "model": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "version": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "duration_ms": {
+                "type": "integer"
+              },
+              "audio_seconds": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "input_tokens": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "output_tokens": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "requests": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "cost_usd": {
+                "type": "number"
+              },
+              "cost_basis": {
+                "type": "string",
+                "enum": [
+                  "metered",
+                  "estimated",
+                  "self_hosted_unpriced",
+                  "manual",
+                  "not_run"
+                ],
+                "description": "manual = done by a person (e.g. hand extraction); not_run = stage skipped. Added in 1.1."
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "stage",
+              "provider",
+              "duration_ms",
+              "cost_usd",
+              "cost_basis"
+            ]
+          }
+        },
+        "totals": {
+          "type": "object",
+          "properties": {
+            "duration_ms": {
+              "type": "integer"
+            },
+            "cost_usd": {
+              "type": "number"
+            },
+            "input_tokens": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "output_tokens": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "duration_ms",
+            "cost_usd",
+            "input_tokens",
+            "output_tokens"
+          ]
+        },
+        "cache": {
+          "type": "object",
+          "properties": {
+            "hit": {
+              "type": "boolean"
+            },
+            "key": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_job_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "hit"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "stages",
+        "totals",
+        "cache"
+      ]
+    },
+    "Versions": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "extractor": {
+          "type": "string"
+        },
+        "stt": {
+          "type": "object",
+          "properties": {
+            "engine": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "engine",
+            "model"
+          ]
+        },
+        "llm": {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "provider",
+            "model"
+          ]
+        },
+        "resolver": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "prompt",
+        "extractor",
+        "stt",
+        "llm"
+      ]
+    },
+    "ReelExtraction": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "reel_extraction/1.1"
+        },
+        "job_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "ok",
+            "partial",
+            "needs_input"
+          ]
+        },
+        "completeness": {
+          "type": "string",
+          "enum": [
+            "extracted",
+            "resolved"
+          ],
+          "description": "extracted = worker output, Places not yet resolved; resolved = API finished resolution."
+        },
+        "title": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "inputs_used": {
+          "$ref": "#/$defs/InputsUsed"
+        },
+        "reel_type": {
+          "$ref": "#/$defs/ReelType"
+        },
+        "destination": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Destination"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "day_map": {
+          "$ref": "#/$defs/DayMap"
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Place"
+          }
+        },
+        "activities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Activity"
+          }
+        },
+        "itinerary": {
+          "$ref": "#/$defs/Itinerary"
+        },
+        "commutes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Commute"
+          }
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Tip"
+          }
+        },
+        "costs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Cost"
+          }
+        },
+        "best_time": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BestTime"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "groupings": {
+          "$ref": "#/$defs/Groupings"
+        },
+        "unresolved_mentions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/UnresolvedMention"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Warning"
+          }
+        },
+        "needs_input": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NeedsInput"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "usage": {
+          "$ref": "#/$defs/Usage"
+        },
+        "versions": {
+          "$ref": "#/$defs/Versions"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "job_id",
+        "generated_at",
+        "outcome",
+        "completeness",
+        "title",
+        "source",
+        "inputs_used",
+        "reel_type",
+        "destination",
+        "day_map",
+        "places",
+        "activities",
+        "itinerary",
+        "commutes",
+        "tips",
+        "costs",
+        "best_time",
+        "groupings",
+        "unresolved_mentions",
+        "warnings",
+        "needs_input",
+        "usage",
+        "versions"
+      ]
+    }
+  }
+}
