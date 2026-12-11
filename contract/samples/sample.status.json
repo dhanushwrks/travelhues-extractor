@@ -1,0 +1,20 @@
+{
+  "job_id": "00000000-0000-4000-8000-000000000001",
+  "client_ref": "saved_reel:7f3c2c1e",
+  "state": "transcribing",
+  "stage_label": "Listening to the reel",
+  "progress_percent": 35,
+  "attempt": 1,
+  "created_at": "2026-12-10T20:29:40+05:30",
+  "updated_at": "2026-12-10T20:29:52+05:30",
+  "finished_at": null,
+  "cache_hit": false,
+  "result_url": null,
+  "partial_counts": {
+    "places": 0,
+    "resolved": 0,
+    "days": 0
+  },
+  "error": null,
+  "needs_input": null
+}

@@ -1,0 +1,2457 @@
+{
+  "schema_version": "reel_extraction/1.1",
+  "job_id": "00000000-0000-4000-8000-000000000001",
+  "generated_at": "2026-12-10T20:30:00+05:30",
+  "outcome": "ok",
+  "completeness": "resolved",
+  "title": "3 days in Seoul, grouped by area",
+  "source": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DakYbj2PSjF/?fqnt=aHJpMGoxMnUwNWlk",
+    "canonical_url": "https://www.instagram.com/reel/DakYbj2PSjF/",
+    "external_id": "DakYbj2PSjF",
+    "author": {
+      "handle": "so_sunidhi",
+      "display_name": "Sunidhi Sonthalia | Travel ✈️",
+      "profile_url": "https://www.instagram.com/so_sunidhi/"
+    },
+    "title": "Video by so_sunidhi",
+    "caption": "SO big that just travelling between two points can eat up your entire day 😭 So here’s the smarter way to do it — 3 days, areas grouped strategically, minimum travel time, maximum exploration 🗺️✨\n\n𝗗𝗔𝗬 𝟭 — Royal Seoul 👑\n📍 Gyeongbokgung Palace → rent a hanbok for free entry & the best photos\n📍 Bukchon Hanok Village → skip the marked spots, the side alleys are the real gem\n📍 Cheonggyecheon Stream → perfect evening walk + b-roll material honestly\n📍 Myeongdong → Olive Young run, street food, skincare ",
+    "caption_chars": 500,
+    "caption_truncated": true,
+    "hashtags": [],
+    "mentioned_accounts": [],
+    "duration_s": 89.84,
+    "languages": {
+      "spoken": "en",
+      "spoken_probability": 0.942,
+      "caption": "en",
+      "code_mixed": false
+    },
+    "posted_at": null,
+    "thumbnail_url": null,
+    "thumbnail_expires_at": null,
+    "thumbnail_storage_path": null,
+    "location_tag": null
+  },
+  "inputs_used": {
+    "transcript": {
+      "used": true,
+      "engine": "local_whisper",
+      "model": "small",
+      "engine_version": null,
+      "language": "en",
+      "language_probability": 0.942,
+      "speech_ratio": 1.0,
+      "word_count": 283,
+      "mean_segment_confidence": null,
+      "confidence": 0.74,
+      "confidence_basis": "language_probability 0.942, speech_ratio 1.0; no per-segment logprobs recorded in the benchmark build; penalty because 8 of 16 distinct proper-noun mentions were garbled.",
+      "escalated": false,
+      "segments": [
+        {
+          "id": 1,
+          "start_s": 0.0,
+          "end_s": 6.12,
+          "text": "Soul is huge and if you don't plan it right, you'll spend more time on the metro rather than actually exploring the city",
+          "no_speech_prob": 0.409,
+          "confidence": null
+        },
+        {
+          "id": 2,
+          "start_s": 6.2,
+          "end_s": 9.08,
+          "text": "So here's a three-day itinerary grouped by areas",
+          "no_speech_prob": 0.409,
+          "confidence": null
+        },
+        {
+          "id": 3,
+          "start_s": 9.08,
+          "end_s": 14.04,
+          "text": "So you're never crossing the city twice in one day. On day one start with Gyeongbokgung Palace",
+          "no_speech_prob": 0.409,
+          "confidence": null
+        },
+        {
+          "id": 4,
+          "start_s": 14.04,
+          "end_s": 20.64,
+          "text": "Go early around 8 to 9 a.m. And if you want rent a Hamburg for free entry then go to Bukchon Hanok Village",
+          "no_speech_prob": 0.409,
+          "confidence": null
+        },
+        {
+          "id": 5,
+          "start_s": 21.08,
+          "end_s": 27.44,
+          "text": "Enjoy the quiet side alleys and then go to Chongyochon Stream a scenic walk connecting Jongno to Myongdong",
+          "no_speech_prob": 0.409,
+          "confidence": null
+        },
+        {
+          "id": 6,
+          "start_s": 27.44,
+          "end_s": 32.4,
+          "text": "Spend your evening in Myongdong, doing shopping, having street food, and complete your skincare",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 7,
+          "start_s": 32.4,
+          "end_s": 33.4,
+          "text": "shopping.",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 8,
+          "start_s": 33.4,
+          "end_s": 38.4,
+          "text": "Spend your day 2 in Gangnam, go to Starfield Library in Kohaksmall, choose a weekday morning",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 9,
+          "start_s": 38.4,
+          "end_s": 44.4,
+          "text": "for more empty shots, then go to Gangnam Statue, a quick photostop outside Kohaksmall, and",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 10,
+          "start_s": 44.4,
+          "end_s": 46.2,
+          "text": "then go to Seoul Forest.",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 11,
+          "start_s": 46.2,
+          "end_s": 47.8,
+          "text": "This is going to be your green if cave.",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 12,
+          "start_s": 47.8,
+          "end_s": 53.12,
+          "text": "You can easily do an afternoon and evening walk there, don't miss this hidden gem.",
+          "no_speech_prob": 0.499,
+          "confidence": null
+        },
+        {
+          "id": 13,
+          "start_s": 53.12,
+          "end_s": 59.32,
+          "text": "Start your day 3 in Insadong, traditional crafts, tea houses, breakfast and cafe options.",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 14,
+          "start_s": 59.32,
+          "end_s": 61.6,
+          "text": "Then go to Iksondong Hanok Village.",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 15,
+          "start_s": 61.6,
+          "end_s": 64.64,
+          "text": "You'll find a lot of cute cafes in restored Hanoks.",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 16,
+          "start_s": 64.64,
+          "end_s": 70.28,
+          "text": "Then go to Han River Park, rent a bike ride along the river and have the infamous convenience",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 17,
+          "start_s": 70.28,
+          "end_s": 72.0,
+          "text": "store ramen by Han River.",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 18,
+          "start_s": 72.0,
+          "end_s": 76.8,
+          "text": "Spend your evening at Ensolt Art, ride the cable car from Myongdong, wash the sunset",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 19,
+          "start_s": 76.8,
+          "end_s": 81.4,
+          "text": "at Namsan Art, enjoy the night view and don't forget to visit the log bridge.",
+          "no_speech_prob": 0.25,
+          "confidence": null
+        },
+        {
+          "id": 20,
+          "start_s": 81.4,
+          "end_s": 85.2,
+          "text": "This is how you spend your 3 days in Seoul and if you want to know which cafes to visit",
+          "no_speech_prob": 0.036,
+          "confidence": null
+        },
+        {
+          "id": 21,
+          "start_s": 85.2,
+          "end_s": 89.48,
+          "text": "and what vegetarian spots are there in Seoul, follow along because I am sharing that next.",
+          "no_speech_prob": 0.036,
+          "confidence": null
+        }
+      ]
+    },
+    "caption": {
+      "used": true,
+      "chars": 500,
+      "confidence": 0.85,
+      "role": "name_correction"
+    },
+    "ocr": {
+      "used": false,
+      "frames_analyzed": 0,
+      "engine": null,
+      "confidence": null,
+      "items": []
+    }
+  },
+  "reel_type": {
+    "value": "day_itinerary",
+    "confidence": 0.98
+  },
+  "destination": {
+    "name": "Seoul",
+    "region": null,
+    "country_code": "KR",
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "source": "transcript",
+        "segment_ids": [
+          20
+        ],
+        "start_s": 81.4,
+        "end_s": 85.2,
+        "quote": "This is how you spend your 3 days in Seoul",
+        "verified": true,
+        "match_score": 1.0
+      },
+      {
+        "source": "caption",
+        "segment_ids": [],
+        "start_s": null,
+        "end_s": null,
+        "quote": "Royal Seoul",
+        "verified": true,
+        "match_score": 1.0
+      }
+    ],
+    "resolution": {
+      "status": "resolved",
+      "source": "google_text_search",
+      "place_id": "PLACEHOLDER_PLACE_ID_seoul",
+      "match_confidence": 0.97,
+      "formatted_address": "Seoul, South Korea (placeholder)",
+      "location": {
+        "lat": 37.5665,
+        "lng": 126.978
+      },
+      "location_expires_at": "2027-01-08T20:30:00+05:30",
+      "candidates": [],
+      "query": {
+        "text_query": "Seoul",
+        "location_bias": {
+          "center": {
+            "lat": 37.5665,
+            "lng": 126.978
+          },
+          "radius_m": 30000
+        },
+        "included_type": null,
+        "language": "en"
+      },
+      "resolved_at": "2026-12-10T20:30:00+05:30",
+      "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+    }
+  },
+  "day_map": {
+    "status": "consistent",
+    "reel_days_count": 3,
+    "trip_days_count": 3,
+    "entries": [
+      {
+        "reel_day": 1,
+        "trip_day": 1,
+        "location": "Seoul (Royal Seoul → Myeongdong)",
+        "basis": "same_numbering",
+        "confidence": 0.95,
+        "note": null,
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              3
+            ],
+            "start_s": 9.08,
+            "end_s": 14.04,
+            "quote": "On day one start with Gyeongbokgung Palace",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "𝗗𝗔𝗬 𝟭 — Royal Seoul",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 2,
+        "trip_day": 2,
+        "location": "Seoul (Gangnam)",
+        "basis": "same_numbering",
+        "confidence": 0.95,
+        "note": null,
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              8
+            ],
+            "start_s": 33.4,
+            "end_s": 38.4,
+            "quote": "Spend your day 2 in Gangnam",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 3,
+        "trip_day": 3,
+        "location": "Seoul (Insadong → Namsan)",
+        "basis": "same_numbering",
+        "confidence": 0.95,
+        "note": null,
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              13
+            ],
+            "start_s": 53.12,
+            "end_s": 59.32,
+            "quote": "Start your day 3 in Insadong",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      }
+    ],
+    "needs_input": null
+  },
+  "places": [
+    {
+      "id": "p1",
+      "name": {
+        "as_said": "Gyeongbokgung Palace",
+        "normalized": "Gyeongbokgung Palace",
+        "aliases": []
+      },
+      "name_source": "spoken",
+      "found_in": "multiple",
+      "category": "sightseeing",
+      "kind": "palace",
+      "area_hint": "Royal Seoul",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            3
+          ],
+          "start_s": 9.08,
+          "end_s": 14.04,
+          "quote": "On day one start with Gyeongbokgung Palace",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Gyeongbokgung Palace → rent a hanbok for free entry & the best photos",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.97,
+        "evidence": 1.0,
+        "resolution": 0.93,
+        "overall": 0.97,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_gyeongbokgung",
+        "match_confidence": 0.93,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.58,
+          "lng": 126.977
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Gyeongbokgung Palace Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+      }
+    },
+    {
+      "id": "p2",
+      "name": {
+        "as_said": "Bukchon Hanok Village",
+        "normalized": "Bukchon Hanok Village",
+        "aliases": []
+      },
+      "name_source": "spoken",
+      "found_in": "multiple",
+      "category": "sightseeing",
+      "kind": "village",
+      "area_hint": "Royal Seoul",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            4
+          ],
+          "start_s": 14.04,
+          "end_s": 20.64,
+          "quote": "then go to Bukchon Hanok Village",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Bukchon Hanok Village → skip the marked spots, the side alleys are the real gem",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.96,
+        "evidence": 1.0,
+        "resolution": 0.92,
+        "overall": 0.96,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_bukchon",
+        "match_confidence": 0.92,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.583,
+          "lng": 126.983
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Bukchon Hanok Village Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+      }
+    },
+    {
+      "id": "p3",
+      "name": {
+        "as_said": "Chongyochon Stream",
+        "normalized": "Cheonggyecheon Stream",
+        "aliases": [
+          "Cheonggyecheon"
+        ]
+      },
+      "name_source": "caption_corrected",
+      "found_in": "multiple",
+      "category": "sightseeing",
+      "kind": "stream_walk",
+      "area_hint": "Jongno to Myeongdong",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            5
+          ],
+          "start_s": 21.08,
+          "end_s": 27.44,
+          "quote": "go to Chongyochon Stream a scenic walk connecting Jongno to Myongdong",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Cheonggyecheon Stream → perfect evening walk + b-roll material honestly",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.93,
+        "evidence": 1.0,
+        "resolution": 0.9,
+        "overall": 0.94,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_cheonggyecheon",
+        "match_confidence": 0.9,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.569,
+          "lng": 126.978
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Cheonggyecheon Stream Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+      }
+    },
+    {
+      "id": "p4",
+      "name": {
+        "as_said": "Myongdong",
+        "normalized": "Myeongdong",
+        "aliases": []
+      },
+      "name_source": "caption_corrected",
+      "found_in": "multiple",
+      "category": "shop",
+      "kind": "shopping_district",
+      "area_hint": "Myeongdong",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            6
+          ],
+          "start_s": 27.44,
+          "end_s": 32.4,
+          "quote": "Spend your evening in Myongdong, doing shopping, having street food",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Myeongdong → Olive Young run, street food, skincare",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.92,
+        "evidence": 1.0,
+        "resolution": 0.85,
+        "overall": 0.92,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_myeongdong",
+        "match_confidence": 0.85,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.563,
+          "lng": 126.985
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Myeongdong Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+      }
+    },
+    {
+      "id": "p5",
+      "name": {
+        "as_said": "Olive Young",
+        "normalized": "Olive Young (Myeongdong)",
+        "aliases": []
+      },
+      "name_source": "caption",
+      "found_in": "caption",
+      "category": "shop",
+      "kind": "chain_store",
+      "area_hint": "Myeongdong",
+      "day": 1,
+      "is_chain": true,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Myeongdong → Olive Young run, street food, skincare",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.85,
+        "evidence": 0.9,
+        "resolution": 0.4,
+        "overall": 0.73,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "ambiguous",
+        "source": "google_text_search",
+        "place_id": null,
+        "match_confidence": 0.4,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [
+          {
+            "place_id": "PLACEHOLDER_PLACE_ID_oliveyoung_branch_A",
+            "formatted_address": null,
+            "location": null,
+            "match_confidence": 0.4,
+            "rank": 1
+          },
+          {
+            "place_id": "PLACEHOLDER_PLACE_ID_oliveyoung_branch_B",
+            "formatted_address": null,
+            "location": null,
+            "match_confidence": 0.38,
+            "rank": 2
+          }
+        ],
+        "query": {
+          "text_query": "Olive Young Myeongdong Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "Chain with several Myeongdong branches; user must pick one or accept 'any branch'. ILLUSTRATIVE placeholders."
+      }
+    },
+    {
+      "id": "p6",
+      "name": {
+        "as_said": "Starfield Library",
+        "normalized": "Starfield Library (Starfield Coex Mall)",
+        "aliases": [
+          "Coex Mall"
+        ]
+      },
+      "name_source": "knowledge_expanded",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "library",
+      "area_hint": "Coex Mall, Gangnam",
+      "day": 2,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            8
+          ],
+          "start_s": 33.4,
+          "end_s": 38.4,
+          "quote": "go to Starfield Library in Kohaksmall, choose a weekday morning",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.9,
+        "evidence": 1.0,
+        "resolution": 0.85,
+        "overall": 0.91,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_starfield_library",
+        "match_confidence": 0.85,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.511,
+          "lng": 127.059
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Starfield Library Coex Mall Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up. 'Kohaksmall' read as Coex Mall from model knowledge only; caption does not cover Day 2."
+      }
+    },
+    {
+      "id": "p7",
+      "name": {
+        "as_said": "Gangnam Statue",
+        "normalized": "Gangnam Style Statue (outside Coex)",
+        "aliases": []
+      },
+      "name_source": "knowledge_expanded",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "statue",
+      "area_hint": "Coex Mall, Gangnam",
+      "day": 2,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            9
+          ],
+          "start_s": 38.4,
+          "end_s": 44.4,
+          "quote": "then go to Gangnam Statue, a quick photostop outside Kohaksmall",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.55,
+        "evidence": 1.0,
+        "resolution": 0.55,
+        "overall": 0.66,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_gangnam_style_statue",
+        "match_confidence": 0.55,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.512,
+          "lng": 127.059
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Gangnam Style statue Coex Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up. Normalised name is a guess; confirm with user."
+      }
+    },
+    {
+      "id": "p8",
+      "name": {
+        "as_said": "Seoul Forest",
+        "normalized": "Seoul Forest",
+        "aliases": []
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "park",
+      "area_hint": "Gangnam",
+      "day": 2,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            10
+          ],
+          "start_s": 44.4,
+          "end_s": 46.2,
+          "quote": "then go to Seoul Forest",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            12
+          ],
+          "start_s": 47.8,
+          "end_s": 53.12,
+          "quote": "You can easily do an afternoon and evening walk there, don't miss this hidden gem.",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.93,
+        "evidence": 1.0,
+        "resolution": 0.9,
+        "overall": 0.94,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_seoul_forest",
+        "match_confidence": 0.9,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.544,
+          "lng": 127.037
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Seoul Forest Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+      }
+    },
+    {
+      "id": "p9",
+      "name": {
+        "as_said": "Insadong",
+        "normalized": "Insadong",
+        "aliases": []
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "neighbourhood",
+      "area_hint": null,
+      "day": 3,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            13
+          ],
+          "start_s": 53.12,
+          "end_s": 59.32,
+          "quote": "Start your day 3 in Insadong, traditional crafts, tea houses, breakfast and cafe options.",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.92,
+        "evidence": 1.0,
+        "resolution": 0.88,
+        "overall": 0.93,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_insadong",
+        "match_confidence": 0.88,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.574,
+          "lng": 126.985
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Insadong Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up."
+      }
+    },
+    {
+      "id": "p10",
+      "name": {
+        "as_said": "Iksondong Hanok Village",
+        "normalized": "Ikseon-dong Hanok Village",
+        "aliases": [
+          "Ikseon-dong"
+        ]
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "village",
+      "area_hint": null,
+      "day": 3,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            14
+          ],
+          "start_s": 59.32,
+          "end_s": 61.6,
+          "quote": "Then go to Iksondong Hanok Village.",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            15
+          ],
+          "start_s": 61.6,
+          "end_s": 64.64,
+          "quote": "You'll find a lot of cute cafes in restored Hanoks.",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.8,
+        "evidence": 1.0,
+        "resolution": 0.85,
+        "overall": 0.87,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_ikseondong",
+        "match_confidence": 0.85,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.575,
+          "lng": 126.99
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "Ikseon-dong Hanok Village Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up. Spelling normalised from model knowledge."
+      }
+    },
+    {
+      "id": "p11",
+      "name": {
+        "as_said": "Han River Park",
+        "normalized": "Han River Park (branch not stated)",
+        "aliases": [
+          "Hangang Park"
+        ]
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "activity",
+      "kind": "park",
+      "area_hint": null,
+      "day": 3,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            16
+          ],
+          "start_s": 64.64,
+          "end_s": 70.28,
+          "quote": "Then go to Han River Park, rent a bike ride along the river",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.88,
+        "evidence": 1.0,
+        "resolution": 0.45,
+        "overall": 0.78,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "ambiguous",
+        "source": "google_text_search",
+        "place_id": null,
+        "match_confidence": 0.45,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [
+          {
+            "place_id": "PLACEHOLDER_PLACE_ID_hangang_park_A",
+            "formatted_address": null,
+            "location": null,
+            "match_confidence": 0.45,
+            "rank": 1
+          },
+          {
+            "place_id": "PLACEHOLDER_PLACE_ID_hangang_park_B",
+            "formatted_address": null,
+            "location": null,
+            "match_confidence": 0.42,
+            "rank": 2
+          }
+        ],
+        "query": {
+          "text_query": "Han River Park Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "Several riverside parks match; reel does not say which. Ask user or default to the one nearest the day's other stops."
+      }
+    },
+    {
+      "id": "p12",
+      "name": {
+        "as_said": "Ensolt Art",
+        "normalized": "N Seoul Tower",
+        "aliases": [
+          "Namsan Art (heard)",
+          "Namsan Tower"
+        ]
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "viewpoint",
+      "area_hint": "Namsan",
+      "day": 3,
+      "is_chain": false,
+      "mention_count": 2,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            18
+          ],
+          "start_s": 72.0,
+          "end_s": 76.8,
+          "quote": "Spend your evening at Ensolt Art, ride the cable car from Myongdong",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            19
+          ],
+          "start_s": 76.8,
+          "end_s": 81.4,
+          "quote": "at Namsan Art, enjoy the night view",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.72,
+        "evidence": 1.0,
+        "resolution": 0.85,
+        "overall": 0.83,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "resolved",
+        "source": "google_text_search",
+        "place_id": "PLACEHOLDER_PLACE_ID_n_seoul_tower",
+        "match_confidence": 0.85,
+        "formatted_address": "Seoul, South Korea (placeholder)",
+        "location": {
+          "lat": 37.551,
+          "lng": 126.988
+        },
+        "location_expires_at": "2027-01-08T20:30:00+05:30",
+        "candidates": [],
+        "query": {
+          "text_query": "N Seoul Tower Namsan Seoul",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 30000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": "2026-12-10T20:30:00+05:30",
+        "note": "ILLUSTRATIVE: place_id is a placeholder, address/coords are rounded approximations, not looked up. Two mishearings ('Ensolt Art', 'Namsan Art') merged into one place using the cable car and night view as context; not caption-confirmed."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "place_id": "p1",
+      "text": "Rent a hanbok for free palace entry and photos",
+      "kind": "rental_experience",
+      "day": 1,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            4
+          ],
+          "start_s": 14.04,
+          "end_s": 20.64,
+          "quote": "And if you want rent a Hamburg for free entry",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "rent a hanbok for free entry & the best photos",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "multiple",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a2",
+      "place_id": "p2",
+      "text": "Explore the quiet side alleys, skip the marked photo spots",
+      "kind": "walk",
+      "day": 1,
+      "time_of_day": "any",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.93,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            5
+          ],
+          "start_s": 21.08,
+          "end_s": 27.44,
+          "quote": "Enjoy the quiet side alleys",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "skip the marked spots, the side alleys are the real gem",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "multiple",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a3",
+      "place_id": "p3",
+      "text": "Evening walk along the stream",
+      "kind": "walk",
+      "day": 1,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.93,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "perfect evening walk",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            5
+          ],
+          "start_s": 21.08,
+          "end_s": 27.44,
+          "quote": "a scenic walk connecting Jongno to Myongdong",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "multiple",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a4",
+      "place_id": "p4",
+      "text": "Shopping",
+      "kind": "shopping",
+      "day": 1,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            6
+          ],
+          "start_s": 27.44,
+          "end_s": 32.4,
+          "quote": "Spend your evening in Myongdong, doing shopping, having street food",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a5",
+      "place_id": "p4",
+      "text": "Street food",
+      "kind": "street_food",
+      "day": 1,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            6
+          ],
+          "start_s": 27.44,
+          "end_s": 32.4,
+          "quote": "having street food, and complete your skincare",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a6",
+      "place_id": "p5",
+      "text": "Olive Young run for skincare",
+      "kind": "shopping",
+      "day": 1,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Olive Young run, street food, skincare",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "caption",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a7",
+      "place_id": "p6",
+      "text": "Photos at the library, on a weekday morning for emptier shots",
+      "kind": "photography",
+      "day": 2,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            8
+          ],
+          "start_s": 33.4,
+          "end_s": 38.4,
+          "quote": "choose a weekday morning",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            9
+          ],
+          "start_s": 38.4,
+          "end_s": 44.4,
+          "quote": "for more empty shots",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a8",
+      "place_id": "p7",
+      "text": "Quick photo stop outside the mall",
+      "kind": "photography",
+      "day": 2,
+      "time_of_day": "any",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            9
+          ],
+          "start_s": 38.4,
+          "end_s": 44.4,
+          "quote": "a quick photostop outside Kohaksmall",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a9",
+      "place_id": "p8",
+      "text": "Afternoon and evening walk",
+      "kind": "walk",
+      "day": 2,
+      "time_of_day": "afternoon",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.93,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            12
+          ],
+          "start_s": 47.8,
+          "end_s": 53.12,
+          "quote": "You can easily do an afternoon and evening walk there",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a10",
+      "place_id": "p9",
+      "text": "Browse traditional crafts and tea houses",
+      "kind": "shopping",
+      "day": 3,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            13
+          ],
+          "start_s": 53.12,
+          "end_s": 59.32,
+          "quote": "traditional crafts, tea houses, breakfast and cafe options",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a11",
+      "place_id": "p9",
+      "text": "Breakfast or cafe stop",
+      "kind": "food",
+      "day": 3,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            13
+          ],
+          "start_s": 53.12,
+          "end_s": 59.32,
+          "quote": "breakfast and cafe options",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a12",
+      "place_id": "p10",
+      "text": "Cafe-hop in restored hanoks",
+      "kind": "food",
+      "day": 3,
+      "time_of_day": "any",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            15
+          ],
+          "start_s": 61.6,
+          "end_s": 64.64,
+          "quote": "a lot of cute cafes in restored Hanoks",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a13",
+      "place_id": "p11",
+      "text": "Rent a bike and ride along the river",
+      "kind": "biking",
+      "day": 3,
+      "time_of_day": "afternoon",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            16
+          ],
+          "start_s": 64.64,
+          "end_s": 70.28,
+          "quote": "rent a bike ride along the river",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a14",
+      "place_id": "p11",
+      "text": "Convenience-store ramen by the river",
+      "kind": "street_food",
+      "day": 3,
+      "time_of_day": "afternoon",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            16
+          ],
+          "start_s": 64.64,
+          "end_s": 70.28,
+          "quote": "have the infamous convenience",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            17
+          ],
+          "start_s": 70.28,
+          "end_s": 72.0,
+          "quote": "store ramen by Han River.",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a15",
+      "place_id": "p12",
+      "text": "Watch the sunset and the night view",
+      "kind": "viewpoint",
+      "day": 3,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            18
+          ],
+          "start_s": 72.0,
+          "end_s": 76.8,
+          "quote": "wash the sunset",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            19
+          ],
+          "start_s": 76.8,
+          "end_s": 81.4,
+          "quote": "enjoy the night view",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    }
+  ],
+  "itinerary": {
+    "structure": "explicit_days",
+    "days_count": 3,
+    "days": [
+      {
+        "day": 1,
+        "title": "Royal Seoul",
+        "area_label": "Royal Seoul → Myeongdong",
+        "summary": "Palace and hanok alleys by day, stream walk and Myeongdong in the evening.",
+        "blocks": [
+          {
+            "id": "b1",
+            "order": 1,
+            "time_of_day": "morning",
+            "time_hint": "around 8 to 9 a.m.",
+            "place_id": "p1",
+            "activity_ids": [
+              "a1"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  4
+                ],
+                "start_s": 14.04,
+                "end_s": 20.64,
+                "quote": "Go early around 8 to 9 a.m.",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b2",
+            "order": 2,
+            "time_of_day": "any",
+            "time_hint": null,
+            "place_id": "p2",
+            "activity_ids": [
+              "a2"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  4
+                ],
+                "start_s": 14.04,
+                "end_s": 20.64,
+                "quote": "then go to Bukchon Hanok Village",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b3",
+            "order": 3,
+            "time_of_day": "evening",
+            "time_hint": null,
+            "place_id": "p3",
+            "activity_ids": [
+              "a3"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "caption",
+                "segment_ids": [],
+                "start_s": null,
+                "end_s": null,
+                "quote": "perfect evening walk",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b4",
+            "order": 4,
+            "time_of_day": "evening",
+            "time_hint": null,
+            "place_id": "p4",
+            "activity_ids": [
+              "a4",
+              "a5"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  6
+                ],
+                "start_s": 27.44,
+                "end_s": 32.4,
+                "quote": "Spend your evening in Myongdong",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b5",
+            "order": 5,
+            "time_of_day": "evening",
+            "time_hint": null,
+            "place_id": "p5",
+            "activity_ids": [
+              "a6"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "caption",
+                "segment_ids": [],
+                "start_s": null,
+                "end_s": null,
+                "quote": "Olive Young run",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Gangnam",
+        "area_label": "Gangnam",
+        "summary": "Coex-area photo stops, then Seoul Forest.",
+        "blocks": [
+          {
+            "id": "b6",
+            "order": 1,
+            "time_of_day": "morning",
+            "time_hint": "weekday morning",
+            "place_id": "p6",
+            "activity_ids": [
+              "a7"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  8
+                ],
+                "start_s": 33.4,
+                "end_s": 38.4,
+                "quote": "choose a weekday morning",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b7",
+            "order": 2,
+            "time_of_day": "any",
+            "time_hint": null,
+            "place_id": "p7",
+            "activity_ids": [
+              "a8"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  9
+                ],
+                "start_s": 38.4,
+                "end_s": 44.4,
+                "quote": "a quick photostop outside Kohaksmall",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b8",
+            "order": 3,
+            "time_of_day": "afternoon",
+            "time_hint": null,
+            "place_id": "p8",
+            "activity_ids": [
+              "a9"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  12
+                ],
+                "start_s": 47.8,
+                "end_s": 53.12,
+                "quote": "an afternoon and evening walk",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Old Seoul to Namsan",
+        "area_label": null,
+        "summary": "Insadong and Ikseon-dong, Han River bike ride, sunset at the tower.",
+        "blocks": [
+          {
+            "id": "b9",
+            "order": 1,
+            "time_of_day": "morning",
+            "time_hint": null,
+            "place_id": "p9",
+            "activity_ids": [
+              "a10",
+              "a11"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  13
+                ],
+                "start_s": 53.12,
+                "end_s": 59.32,
+                "quote": "Start your day 3 in Insadong",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b10",
+            "order": 2,
+            "time_of_day": "any",
+            "time_hint": null,
+            "place_id": "p10",
+            "activity_ids": [
+              "a12"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  14
+                ],
+                "start_s": 59.32,
+                "end_s": 61.6,
+                "quote": "Then go to Iksondong Hanok Village.",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b11",
+            "order": 3,
+            "time_of_day": "afternoon",
+            "time_hint": null,
+            "place_id": "p11",
+            "activity_ids": [
+              "a13",
+              "a14"
+            ],
+            "note": "Time of day not stated; placed between the morning stops and the evening tower visit.",
+            "basis": "inferred",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  16
+                ],
+                "start_s": 64.64,
+                "end_s": 70.28,
+                "quote": "Then go to Han River Park",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b12",
+            "order": 4,
+            "time_of_day": "evening",
+            "time_hint": null,
+            "place_id": "p12",
+            "activity_ids": [
+              "a15"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  18
+                ],
+                "start_s": 72.0,
+                "end_s": 76.8,
+                "quote": "Spend your evening at Ensolt Art",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      }
+    ]
+  },
+  "commutes": [
+    {
+      "id": "c1",
+      "from": {
+        "place_id": "p4",
+        "text": "Myeongdong"
+      },
+      "to": {
+        "place_id": "p12",
+        "text": "N Seoul Tower"
+      },
+      "kind": "between_places",
+      "mode": "cable_car",
+      "duration_minutes": null,
+      "duration_text": null,
+      "distance_m": null,
+      "cost": null,
+      "day": 3,
+      "note": "Ride the cable car up from Myeongdong.",
+      "source": "reel",
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            18
+          ],
+          "start_s": 72.0,
+          "end_s": 76.8,
+          "quote": "ride the cable car from Myongdong",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t1",
+      "scope": "trip",
+      "place_id": null,
+      "day": null,
+      "category": "planning",
+      "text": "Seoul is huge. Group sights by area so you never cross the city twice in one day.",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            1
+          ],
+          "start_s": 0.0,
+          "end_s": 6.12,
+          "quote": "you'll spend more time on the metro rather than actually exploring the city",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            3
+          ],
+          "start_s": 9.08,
+          "end_s": 14.04,
+          "quote": "So you're never crossing the city twice in one day",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "scope": "place",
+      "place_id": "p1",
+      "day": 1,
+      "category": "timing",
+      "text": "Go early, around 8 to 9 a.m.",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            4
+          ],
+          "start_s": 14.04,
+          "end_s": 20.64,
+          "quote": "Go early around 8 to 9 a.m.",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "scope": "place",
+      "place_id": "p1",
+      "day": 1,
+      "category": "money",
+      "text": "Renting a hanbok gives free entry to the palace.",
+      "confidence": 0.93,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            4
+          ],
+          "start_s": 14.04,
+          "end_s": 20.64,
+          "quote": "rent a Hamburg for free entry",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "rent a hanbok for free entry",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "scope": "place",
+      "place_id": "p2",
+      "day": 1,
+      "category": "crowd",
+      "text": "Skip the marked photo spots; the quiet side alleys are the real gem.",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "skip the marked spots, the side alleys are the real gem",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "scope": "place",
+      "place_id": "p6",
+      "day": 2,
+      "category": "crowd",
+      "text": "Go on a weekday morning for emptier shots.",
+      "confidence": 0.93,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            8
+          ],
+          "start_s": 33.4,
+          "end_s": 38.4,
+          "quote": "choose a weekday morning",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            9
+          ],
+          "start_s": 38.4,
+          "end_s": 44.4,
+          "quote": "for more empty shots",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    }
+  ],
+  "costs": [],
+  "best_time": null,
+  "groupings": {
+    "by_day": [
+      {
+        "day": 1,
+        "place_ids": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "day": 2,
+        "place_ids": [
+          "p6",
+          "p7",
+          "p8"
+        ]
+      },
+      {
+        "day": 3,
+        "place_ids": [
+          "p9",
+          "p10",
+          "p11",
+          "p12"
+        ]
+      }
+    ],
+    "by_area": [
+      {
+        "area_key": "royal_seoul",
+        "label": "Royal Seoul",
+        "basis": "reel_stated",
+        "place_ids": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "area_key": "myeongdong",
+        "label": "Myeongdong",
+        "basis": "reel_stated",
+        "place_ids": [
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "area_key": "gangnam",
+        "label": "Gangnam (Coex area)",
+        "basis": "reel_stated",
+        "place_ids": [
+          "p6",
+          "p7",
+          "p8"
+        ]
+      },
+      {
+        "area_key": "old_town_cluster",
+        "label": "Insadong + Ikseon-dong",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p9",
+          "p10"
+        ]
+      },
+      {
+        "area_key": "han_river",
+        "label": "Han River",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p11"
+        ]
+      },
+      {
+        "area_key": "namsan",
+        "label": "Namsan",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p12"
+        ]
+      }
+    ],
+    "by_category": [
+      {
+        "category": "sightseeing",
+        "place_ids": [
+          "p1",
+          "p2",
+          "p3",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p12"
+        ]
+      },
+      {
+        "category": "shop",
+        "place_ids": [
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "category": "activity",
+        "place_ids": [
+          "p11"
+        ]
+      }
+    ]
+  },
+  "unresolved_mentions": [
+    {
+      "id": "m1",
+      "raw_text": "log bridge",
+      "reason": "ambiguous",
+      "hint": "Said at the end of the Namsan/N Seoul Tower segment. Could be a mishearing of a bridge or a path name; not enough context to name a place.",
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            19
+          ],
+          "start_s": 76.8,
+          "end_s": 81.4,
+          "quote": "don't forget to visit the log bridge",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "day": 3,
+      "activity_ids": [],
+      "block_ids": []
+    }
+  ],
+  "warnings": [
+    {
+      "code": "caption_truncated",
+      "severity": "warn",
+      "message": "Caption we have is exactly 500 characters and stops after Day 1's Myeongdong line, so Days 2 and 3 have no caption to correct names against. Check the worker stores the full caption.",
+      "ref": "source.caption"
+    },
+    {
+      "code": "stt_terms_corrected_from_caption",
+      "severity": "info",
+      "message": "Fixed using the caption: 'Hamburg' → hanbok, 'Chongyochon' → Cheonggyecheon, 'Myongdong' → Myeongdong.",
+      "ref": "a1,p3,p4"
+    },
+    {
+      "code": "stt_terms_unconfirmed",
+      "severity": "warn",
+      "message": "Day 2 and Day 3 names were repaired from model knowledge only (no caption): 'Kohaksmall' → Coex Mall, 'Iksondong' → Ikseon-dong, 'Ensolt Art' and 'Namsan Art' → N Seoul Tower. Show these with 'confirm' chips.",
+      "ref": "p6,p7,p10,p12"
+    },
+    {
+      "code": "ambiguous_place",
+      "severity": "warn",
+      "message": "Several Places matches; user must pick.",
+      "ref": "p5,p11"
+    },
+    {
+      "code": "stt_escalation_suggested",
+      "severity": "info",
+      "message": "Many garbled proper nouns with the 'small' model. Re-running just the transcript on large-v3-turbo (about +30 s on the benchmark box) fixed 'Coex Mall' and 'Namsan' spellings in testing; enable escalate_on_low_confidence to do it automatically.",
+      "ref": null
+    },
+    {
+      "code": "creator_mentions_followup",
+      "severity": "info",
+      "message": "Creator says a follow-up covers cafes and vegetarian spots in Seoul. Not part of this reel.",
+      "ref": null
+    },
+    {
+      "code": "example_illustrative_resolution",
+      "severity": "info",
+      "message": "All Google place_id values, addresses and coordinates in this document are placeholders for illustration. No Places lookups were run.",
+      "ref": null
+    }
+  ],
+  "needs_input": null,
+  "usage": {
+    "stages": [
+      {
+        "stage": "transcribing",
+        "provider": "faster-whisper",
+        "model": "small",
+        "version": null,
+        "duration_ms": 9100,
+        "audio_seconds": 89.84,
+        "input_tokens": null,
+        "output_tokens": null,
+        "requests": null,
+        "cost_usd": 0.0,
+        "cost_basis": "self_hosted_unpriced"
+      },
+      {
+        "stage": "extracting",
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "version": null,
+        "duration_ms": 6500,
+        "audio_seconds": null,
+        "input_tokens": 2600,
+        "output_tokens": 2200,
+        "requests": 1,
+        "cost_usd": 0.0063,
+        "cost_basis": "estimated"
+      },
+      {
+        "stage": "resolving",
+        "provider": "google_places",
+        "model": "text_search_pro",
+        "version": null,
+        "duration_ms": 2400,
+        "audio_seconds": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "requests": 11,
+        "cost_usd": 0.352,
+        "cost_basis": "estimated"
+      }
+    ],
+    "totals": {
+      "duration_ms": 18000,
+      "cost_usd": 0.3583,
+      "input_tokens": 2600,
+      "output_tokens": 2200
+    },
+    "cache": {
+      "hit": false,
+      "key": "instagram:DakYbj2PSjF:reel_extraction/1.0:extract-v1-draft",
+      "source_job_id": null
+    }
+  },
+  "versions": {
+    "schema": "reel_extraction/1.1",
+    "prompt": "extract-v1-draft",
+    "extractor": "0.0.0-example",
+    "stt": {
+      "engine": "local_whisper",
+      "model": "small"
+    },
+    "llm": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "resolver": "resolver-v1-draft"
+  }
+}

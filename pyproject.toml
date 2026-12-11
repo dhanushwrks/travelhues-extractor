@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travelhues-extractor"
+version = "0.1.0"
+description = "TravelHues worker: Instagram reel / YouTube URL to a reel_extraction/1.1 itinerary draft"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  # av 17+ breaks faster-whisper 1.2.x audio decoding. Keep this pin.
+  "av==16.1.0",
+  "faster-whisper==1.2.1",
+  "google-genai>=1.33.0",
+  "jsonschema>=4.23.0",
+  "psutil>=6.0.0",
+  "yt-dlp==2026.12.6",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.8",
+]
+
+[project.scripts]
+travelhues-extract = "travelhues_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+travelhues_extractor = ["py.typed", "data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+src = ["src", "tests", "bench", "contract"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

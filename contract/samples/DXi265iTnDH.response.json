@@ -1,0 +1,3476 @@
+{
+  "schema_version": "reel_extraction/1.1",
+  "job_id": "0de33e6c-d562-4e7b-8c9f-7056b8524913",
+  "generated_at": "2026-12-11T00:39:03+05:30",
+  "outcome": "ok",
+  "completeness": "extracted",
+  "title": "6 days in Seoul: day-wise itinerary",
+  "source": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DXi265iTnDH/?jplx=bjczM3AwMGl5dGpm",
+    "canonical_url": "https://www.instagram.com/reel/DXi265iTnDH/",
+    "external_id": "DXi265iTnDH",
+    "author": {
+      "handle": "valineandaditya",
+      "display_name": "Valine & Aditya - Travel and Love",
+      "profile_url": "https://www.instagram.com/valineandaditya/"
+    },
+    "title": "Video by valineandaditya",
+    "caption": "Out of 8 days in South Korea, we spent 6 days in Seoul and here’s a complete travel guide 🌸 \n\nDay 1 - Day 4 : Seoul \nDay 5- Day 6 - Busan \nDay 7 - Day 8 - Seoul\n\nThings to keep in mind: \n\n👉🏼 We booked the Nami island tour throug @klooktravel \n👉🏼 We planned the itinerary keeping in mind the areas nearby each other\n👉🏼 Each day we walked approx 15k steps so keep pack the most comfortable shoes\n\n.\n.\n.\n.\n.\n.\n.\n.\n[ south korea itinerary , Seoul itinerary , south korea trip , south korea travel , indian travel couple , south korea travel budget ]",
+    "caption_chars": 545,
+    "caption_truncated": false,
+    "hashtags": [],
+    "mentioned_accounts": [
+      "klooktravel"
+    ],
+    "duration_s": 100.06,
+    "languages": {
+      "spoken": "en",
+      "spoken_probability": 0.999,
+      "caption": "en",
+      "code_mixed": false
+    },
+    "posted_at": "2026-04-23T12:05:00+05:30",
+    "thumbnail_url": "https://scontent-bom2-1.cdninstagram.com/v/t51.82787-15/672445630_17873376639603510_7376979905967631486_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzg4MjkwNzM3MDc2Njg4OTE1OTE3ODczMzc2NjM2NjAzNTEw.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=VdSFUcHzsToQ7kNvwGmOv3O&_nc_oc=AdrMXUVyjWdAMteFvVFmSw93wM-bmyOjE1SDIRi3kjGS8Zx22WwJfZe8r_yyjCW5ETDCBlXwCctTD5IK_lQSopP6&_nc_zt=23&_nc_ht=scontent-bom2-1.cdninstagram.com&_nc_gid=GOe9Ha0djCayigzYE4uIJw&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQVz9tsdvxgPvuWFMmVGIXkEs_P33TihzvnkKFy45UOJVw&oe=6B20D17B",
+    "thumbnail_expires_at": "2026-12-15T11:04:51+05:30",
+    "thumbnail_storage_path": null,
+    "location_tag": null
+  },
+  "inputs_used": {
+    "transcript": {
+      "used": true,
+      "engine": "local_whisper",
+      "model": "large-v3-turbo",
+      "engine_version": "faster-whisper 1.2.1",
+      "language": "en",
+      "language_probability": 0.999,
+      "speech_ratio": 1.0,
+      "word_count": 374,
+      "mean_segment_confidence": null,
+      "confidence": 0.7,
+      "confidence_basis": "language_probability 0.999, speech_ratio 1.0, clear English narration; penalty because about 10 of 17 proper-noun mentions were garbled.",
+      "escalated": false,
+      "segments": [
+        {
+          "id": 1,
+          "start_s": 0.0,
+          "end_s": 3.96,
+          "text": "If you are planning a trip to South Korea, then steal our 6insula Seoul itinerary.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 2,
+          "start_s": 4.34,
+          "end_s": 8.94,
+          "text": "Day 1 start by visiting Byungbukong Palace, rent a handbook dress for free entry and cute pictures.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 3,
+          "start_s": 9.26,
+          "end_s": 13.06,
+          "text": "Next, visit Bakchan Hanok Village which is a group of traditional Korean houses called Hanok.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 4,
+          "start_s": 13.34,
+          "end_s": 16.72,
+          "text": "Now head towards Insarong Market. It's the best place to shop your souvenirs.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 5,
+          "start_s": 16.98,
+          "end_s": 19.7,
+          "text": "It has cute tea houses, small cafes and fun activities.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 6,
+          "start_s": 20.12,
+          "end_s": 22.72,
+          "text": "For Day 2, we booked Nami Island Tour which took a full day.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 7,
+          "start_s": 22.96,
+          "end_s": 27.12,
+          "text": "Our trip started with Alpaca World Tour, then Rail Park Activity where we rode the rail bike",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 8,
+          "start_s": 27.12,
+          "end_s": 30.7,
+          "text": "across scenic beauty and ended our tour by taking a stroll at the Nami island.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 9,
+          "start_s": 31.0,
+          "end_s": 34.36,
+          "text": "We made it more fun by adding ziplining and motorboat as a way to reach the island.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 10,
+          "start_s": 34.92,
+          "end_s": 36.56,
+          "text": "Day 3 started at the Enseul Tower.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 11,
+          "start_s": 36.86,
+          "end_s": 39.46,
+          "text": "The entry is free while you can still book the ticket for observatory",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 12,
+          "start_s": 39.46,
+          "end_s": 41.12,
+          "text": "to get the panoramic view of the city.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 13,
+          "start_s": 41.52,
+          "end_s": 45.42,
+          "text": "We suggest doing a downhill hike to get the most beautiful naturistic view.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 14,
+          "start_s": 45.7,
+          "end_s": 48.38,
+          "text": "From there we went to the Range Report Cafe which is a desert place",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 15,
+          "start_s": 48.38,
+          "end_s": 50.06,
+          "text": "that rains 24 into 7.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 16,
+          "start_s": 50.5,
+          "end_s": 51.52,
+          "text": "Quite skippable honestly.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 17,
+          "start_s": 51.94,
+          "end_s": 54.28,
+          "text": "End the day we're exploring the bustling streets of Hongdae",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 18,
+          "start_s": 54.28,
+          "end_s": 55.82,
+          "text": "for nightlife, shopping and dinner.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 19,
+          "start_s": 56.34,
+          "end_s": 58.74,
+          "text": "Day 4 started with some breakfast at the Pain Peridou Cafe.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 20,
+          "start_s": 59.04,
+          "end_s": 60.76,
+          "text": "You can stroll around the market for some shopping.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 21,
+          "start_s": 61.12,
+          "end_s": 64.46,
+          "text": "Next stop is Gangnam Coex Mall for the very famous Taffy Library.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 22,
+          "start_s": 65.06,
+          "end_s": 67.72,
+          "text": "Also get pictures clicked by the famous Gangnam style statue.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 23,
+          "start_s": 68.08,
+          "end_s": 70.58,
+          "text": "Next we went to the Baskin-Jobbins workshop for cute dessert.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 24,
+          "start_s": 70.94,
+          "end_s": 74.3,
+          "text": "Day 5 started in the afternoon with some lunch in the Exiondong Market.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 25,
+          "start_s": 74.58,
+          "end_s": 76.28,
+          "text": "Great place for aesthetic cafes and shopping.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 26,
+          "start_s": 76.64,
+          "end_s": 79.14,
+          "text": "Next we went for a naturistic stroll at the Chongachon Stream",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 27,
+          "start_s": 79.14,
+          "end_s": 81.28,
+          "text": "which is built right in the middle of the busy streets.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 28,
+          "start_s": 81.42,
+          "end_s": 84.64,
+          "text": "Spent a relaxable evening there, grab some dinner and that's it.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 29,
+          "start_s": 84.64,
+          "end_s": 87.6,
+          "text": "Day 6 started with breakfast at a bakery and yogurt bowl place.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 30,
+          "start_s": 87.86,
+          "end_s": 90.1,
+          "text": "From there, we went to explore the perfume stores nearby.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 31,
+          "start_s": 90.42,
+          "end_s": 92.34,
+          "text": "Ended the day by exploring the Myeongdong market.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 32,
+          "start_s": 92.52,
+          "end_s": 95.14,
+          "text": "Shopped our hearts out because today was all about shopping.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 33,
+          "start_s": 95.56,
+          "end_s": 97.54,
+          "text": "Had the last moment of the trip and that's it.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        },
+        {
+          "id": 34,
+          "start_s": 97.86,
+          "end_s": 99.78,
+          "text": "Save and share this video with your travel partner.",
+          "no_speech_prob": 0.0,
+          "confidence": null
+        }
+      ]
+    },
+    "caption": {
+      "used": true,
+      "chars": 545,
+      "confidence": 0.9,
+      "role": "context"
+    },
+    "ocr": {
+      "used": false,
+      "frames_analyzed": 0,
+      "engine": null,
+      "confidence": null
+    }
+  },
+  "reel_type": {
+    "value": "day_itinerary",
+    "confidence": 0.97
+  },
+  "destination": {
+    "name": "Seoul",
+    "region": null,
+    "country_code": "KR",
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "source": "transcript",
+        "segment_ids": [
+          1
+        ],
+        "start_s": 0.0,
+        "end_s": 3.96,
+        "quote": "steal our 6insula Seoul itinerary",
+        "verified": true,
+        "match_score": 1.0
+      },
+      {
+        "source": "caption",
+        "segment_ids": [],
+        "start_s": null,
+        "end_s": null,
+        "quote": "we spent 6 days in Seoul",
+        "verified": true,
+        "match_score": 1.0
+      }
+    ],
+    "resolution": {
+      "status": "pending",
+      "source": null,
+      "place_id": null,
+      "match_confidence": null,
+      "formatted_address": null,
+      "location": null,
+      "location_expires_at": null,
+      "candidates": [],
+      "query": {
+        "text_query": "Seoul, South Korea",
+        "location_bias": null,
+        "included_type": null,
+        "language": "en"
+      },
+      "resolved_at": null,
+      "note": "PLACEHOLDER: not looked up (no Google Places key)."
+    }
+  },
+  "day_map": {
+    "status": "needs_confirmation",
+    "reel_days_count": 6,
+    "trip_days_count": 8,
+    "entries": [
+      {
+        "reel_day": 1,
+        "trip_day": 1,
+        "location": "Seoul",
+        "basis": "caption_stated",
+        "confidence": 0.9,
+        "note": null,
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              2
+            ],
+            "start_s": 4.34,
+            "end_s": 8.94,
+            "quote": "Day 1 start by visiting Byungbukong Palace",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 1 - Day 4 : Seoul",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 2,
+        "trip_day": 2,
+        "location": "Seoul (Nami Island day trip, Gapyeong)",
+        "basis": "same_numbering",
+        "confidence": 0.85,
+        "note": "Nami Island is a day trip outside Seoul; caption counts Days 1-4 as Seoul.",
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              6
+            ],
+            "start_s": 20.12,
+            "end_s": 22.72,
+            "quote": "For Day 2, we booked Nami Island Tour",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 1 - Day 4 : Seoul",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 3,
+        "trip_day": 3,
+        "location": "Seoul",
+        "basis": "same_numbering",
+        "confidence": 0.9,
+        "note": null,
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              10
+            ],
+            "start_s": 34.92,
+            "end_s": 36.56,
+            "quote": "Day 3 started at the Enseul Tower",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 1 - Day 4 : Seoul",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 4,
+        "trip_day": 4,
+        "location": "Seoul",
+        "basis": "same_numbering",
+        "confidence": 0.9,
+        "note": null,
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              19
+            ],
+            "start_s": 56.34,
+            "end_s": 58.74,
+            "quote": "Day 4 started with some breakfast at the Pain Peridou Cafe",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 1 - Day 4 : Seoul",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": null,
+        "trip_day": 5,
+        "location": "Busan",
+        "basis": "caption_only",
+        "confidence": 0.85,
+        "note": "Caption lists trip Days 5-6 as Busan. The reel does not narrate Busan.",
+        "evidence": [
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 5- Day 6 - Busan",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": null,
+        "trip_day": 6,
+        "location": "Busan",
+        "basis": "caption_only",
+        "confidence": 0.85,
+        "note": "Caption lists trip Days 5-6 as Busan. The reel does not narrate Busan.",
+        "evidence": [
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 5- Day 6 - Busan",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 5,
+        "trip_day": 7,
+        "location": "Seoul",
+        "basis": "inferred_from_places",
+        "confidence": 0.7,
+        "note": "Audio calls this 'Day 5'; its places (Ikseon-dong, Cheonggyecheon) are in Seoul, and the caption puts the second Seoul block on trip Days 7-8.",
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              24
+            ],
+            "start_s": 70.94,
+            "end_s": 74.3,
+            "quote": "Day 5 started in the afternoon with some lunch in the Exiondong Market",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 7 - Day 8 - Seoul",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      },
+      {
+        "reel_day": 6,
+        "trip_day": 8,
+        "location": "Seoul",
+        "basis": "inferred_from_places",
+        "confidence": 0.7,
+        "note": "Audio calls this 'Day 6' and it ends the trip ('last moment of the trip'); Myeongdong is in Seoul.",
+        "evidence": [
+          {
+            "source": "transcript",
+            "segment_ids": [
+              29
+            ],
+            "start_s": 84.64,
+            "end_s": 87.6,
+            "quote": "Day 6 started with breakfast at a bakery and yogurt bowl place",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "caption",
+            "segment_ids": [],
+            "start_s": null,
+            "end_s": null,
+            "quote": "Day 7 - Day 8 - Seoul",
+            "verified": true,
+            "match_score": 1.0
+          },
+          {
+            "source": "transcript",
+            "segment_ids": [
+              33
+            ],
+            "start_s": 95.56,
+            "end_s": 97.54,
+            "quote": "Had the last moment of the trip and that's it",
+            "verified": true,
+            "match_score": 1.0
+          }
+        ]
+      }
+    ],
+    "needs_input": {
+      "reason": "day_map_unclear",
+      "prompt": "The caption splits an 8-day South Korea trip as Days 1-4 Seoul, Days 5-6 Busan, Days 7-8 Seoul, but the reel talks about six 'Day 1-6' days, all in Seoul. Should the reel's Day 5 and Day 6 be saved as trip Day 7 and Day 8?",
+      "options": [
+        {
+          "type": "confirm_day_map",
+          "label": "Yes: reel Days 5-6 = trip Days 7-8 (Busan = trip Days 5-6)",
+          "day_map": [
+            {
+              "reel_day": 1,
+              "trip_day": 1
+            },
+            {
+              "reel_day": 2,
+              "trip_day": 2
+            },
+            {
+              "reel_day": 3,
+              "trip_day": 3
+            },
+            {
+              "reel_day": 4,
+              "trip_day": 4
+            },
+            {
+              "reel_day": null,
+              "trip_day": 5
+            },
+            {
+              "reel_day": null,
+              "trip_day": 6
+            },
+            {
+              "reel_day": 5,
+              "trip_day": 7
+            },
+            {
+              "reel_day": 6,
+              "trip_day": 8
+            }
+          ]
+        },
+        {
+          "type": "edit_day_map",
+          "label": "No, let me set the days"
+        }
+      ]
+    }
+  },
+  "places": [
+    {
+      "id": "p1",
+      "name": {
+        "as_said": "Byungbukong Palace",
+        "normalized": "Gyeongbokgung Palace",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "palace",
+      "area_hint": "Jongno (historic centre)",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            2
+          ],
+          "start_s": 4.34,
+          "end_s": 8.94,
+          "quote": "Day 1 start by visiting Byungbukong Palace",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.9,
+        "evidence": 0.8,
+        "resolution": null,
+        "overall": 0.86,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Gyeongbokgung Palace",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p2",
+      "name": {
+        "as_said": "Bakchan Hanok Village",
+        "normalized": "Bukchon Hanok Village",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "village",
+      "area_hint": "Jongno (historic centre)",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            3
+          ],
+          "start_s": 9.26,
+          "end_s": 13.06,
+          "quote": "Next, visit Bakchan Hanok Village",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.88,
+        "evidence": 0.78,
+        "resolution": null,
+        "overall": 0.84,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Bukchon Hanok Village",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p3",
+      "name": {
+        "as_said": "Insarong Market",
+        "normalized": "Insadong",
+        "aliases": [
+          "Insadong Street",
+          "Insadong-gil"
+        ]
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "shop",
+      "kind": "shopping_street",
+      "area_hint": "Jongno (historic centre)",
+      "day": 1,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            4
+          ],
+          "start_s": 13.34,
+          "end_s": 16.72,
+          "quote": "Now head towards Insarong Market",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.85,
+        "evidence": 0.75,
+        "resolution": null,
+        "overall": 0.81,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Insadong",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p4",
+      "name": {
+        "as_said": "Alpaca World",
+        "normalized": "Alpaca World (Hongcheon)",
+        "aliases": []
+      },
+      "name_source": "knowledge_expanded",
+      "found_in": "transcript",
+      "category": "activity",
+      "kind": "animal_park",
+      "area_hint": "Gangwon (Nami Island day-trip area)",
+      "day": 2,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            7
+          ],
+          "start_s": 22.96,
+          "end_s": 27.12,
+          "quote": "Our trip started with Alpaca World Tour",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.85,
+        "evidence": 0.85,
+        "resolution": null,
+        "overall": 0.85,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Alpaca World (Hongcheon)",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p5",
+      "name": {
+        "as_said": "Rail Park",
+        "normalized": "Gapyeong Rail Park",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "activity",
+      "kind": "rail_bike",
+      "area_hint": "Gapyeong (Nami Island day-trip area)",
+      "day": 2,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            7
+          ],
+          "start_s": 22.96,
+          "end_s": 27.12,
+          "quote": "then Rail Park Activity where we rode the rail bike",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.75,
+        "evidence": 0.7,
+        "resolution": null,
+        "overall": 0.73,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Gapyeong Rail Park",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p6",
+      "name": {
+        "as_said": "Nami island",
+        "normalized": "Nami Island",
+        "aliases": [
+          "Namiseom"
+        ]
+      },
+      "name_source": "spoken",
+      "found_in": "multiple",
+      "category": "sightseeing",
+      "kind": "island",
+      "area_hint": "Gapyeong (Nami Island day-trip area)",
+      "day": 2,
+      "is_chain": false,
+      "mention_count": 3,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            6
+          ],
+          "start_s": 20.12,
+          "end_s": 22.72,
+          "quote": "we booked Nami Island Tour which took a full day",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            8
+          ],
+          "start_s": 27.12,
+          "end_s": 30.7,
+          "quote": "ended our tour by taking a stroll at the Nami island",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "We booked the Nami island tour throug @klooktravel",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.95,
+        "evidence": 0.95,
+        "resolution": null,
+        "overall": 0.95,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Nami Island",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p7",
+      "name": {
+        "as_said": "the Enseul Tower",
+        "normalized": "N Seoul Tower",
+        "aliases": [
+          "Namsan Seoul Tower"
+        ]
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "viewpoint",
+      "area_hint": "Namsan",
+      "day": 3,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            10
+          ],
+          "start_s": 34.92,
+          "end_s": 36.56,
+          "quote": "Day 3 started at the Enseul Tower",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.88,
+        "evidence": 0.78,
+        "resolution": null,
+        "overall": 0.84,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "N Seoul Tower",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p8",
+      "name": {
+        "as_said": "the Range Report Cafe",
+        "normalized": "Rain Report (branch not stated)",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "food",
+      "kind": "theme_cafe",
+      "area_hint": null,
+      "day": 3,
+      "is_chain": true,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            14,
+            15
+          ],
+          "start_s": 45.7,
+          "end_s": 50.06,
+          "quote": "From there we went to the Range Report Cafe which is a desert place that rains 24 into 7",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.8,
+        "evidence": 0.7,
+        "resolution": null,
+        "overall": 0.76,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Rain Report (branch not stated)",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver. Rain Report has several Seoul branches (e.g. Hannam/Itaewon and Ikseon-dong); the reel does not say which."
+      }
+    },
+    {
+      "id": "p9",
+      "name": {
+        "as_said": "Hongdae",
+        "normalized": "Hongdae",
+        "aliases": [
+          "Hongik University area"
+        ]
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "activity",
+      "kind": "neighbourhood",
+      "area_hint": "Hongdae",
+      "day": 3,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            17
+          ],
+          "start_s": 51.94,
+          "end_s": 54.28,
+          "quote": "exploring the bustling streets of Hongdae",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.92,
+        "evidence": 0.9,
+        "resolution": null,
+        "overall": 0.91,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Hongdae",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p10",
+      "name": {
+        "as_said": "the Pain Peridou Cafe",
+        "normalized": "Pain Perdu (Yeonnam-dong)",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "food",
+      "kind": "cafe",
+      "area_hint": "Yeonnam-dong",
+      "day": 4,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            19
+          ],
+          "start_s": 56.34,
+          "end_s": 58.74,
+          "quote": "Day 4 started with some breakfast at the Pain Peridou Cafe",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.75,
+        "evidence": 0.65,
+        "resolution": null,
+        "overall": 0.71,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Pain Perdu (Yeonnam-dong)",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p11",
+      "name": {
+        "as_said": "Gangnam Coex Mall",
+        "normalized": "Starfield Coex Mall",
+        "aliases": [
+          "COEX Mall"
+        ]
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "shop",
+      "kind": "shopping_mall",
+      "area_hint": "Gangnam (Coex area)",
+      "day": 4,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            21
+          ],
+          "start_s": 61.12,
+          "end_s": 64.46,
+          "quote": "Next stop is Gangnam Coex Mall",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.92,
+        "evidence": 0.9,
+        "resolution": null,
+        "overall": 0.91,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Starfield Coex Mall",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p12",
+      "name": {
+        "as_said": "Taffy Library",
+        "normalized": "Starfield Library",
+        "aliases": [
+          "Starfield Library (Coex Mall)"
+        ]
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "library",
+      "area_hint": "Gangnam (Coex area)",
+      "day": 4,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            21
+          ],
+          "start_s": 61.12,
+          "end_s": 64.46,
+          "quote": "for the very famous Taffy Library",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.85,
+        "evidence": 0.75,
+        "resolution": null,
+        "overall": 0.81,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Starfield Library",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p13",
+      "name": {
+        "as_said": "Gangnam style statue",
+        "normalized": "Gangnam Style Statue",
+        "aliases": [
+          "GangnamDol"
+        ]
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "statue",
+      "area_hint": "Gangnam (Coex area)",
+      "day": 4,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            22
+          ],
+          "start_s": 65.06,
+          "end_s": 67.72,
+          "quote": "get pictures clicked by the famous Gangnam style statue",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.93,
+        "evidence": 0.9,
+        "resolution": null,
+        "overall": 0.92,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Gangnam Style Statue",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p14",
+      "name": {
+        "as_said": "the Baskin-Jobbins workshop",
+        "normalized": "Workshop by Baskin-Robbins (Gangnam)",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "food",
+      "kind": "dessert_shop",
+      "area_hint": "Gangnam",
+      "day": 4,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            23
+          ],
+          "start_s": 68.08,
+          "end_s": 70.58,
+          "quote": "Next we went to the Baskin-Jobbins workshop for cute dessert",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.82,
+        "evidence": 0.72,
+        "resolution": null,
+        "overall": 0.78,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Workshop by Baskin-Robbins (Gangnam)",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p15",
+      "name": {
+        "as_said": "the Exiondong Market",
+        "normalized": "Ikseon-dong",
+        "aliases": [
+          "Ikseon-dong Hanok Village"
+        ]
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "food",
+      "kind": "neighbourhood",
+      "area_hint": "Jongno (historic centre)",
+      "day": 5,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            24
+          ],
+          "start_s": 70.94,
+          "end_s": 74.3,
+          "quote": "some lunch in the Exiondong Market",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.82,
+        "evidence": 0.72,
+        "resolution": null,
+        "overall": 0.78,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Ikseon-dong",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p16",
+      "name": {
+        "as_said": "the Chongachon Stream",
+        "normalized": "Cheonggyecheon Stream",
+        "aliases": []
+      },
+      "name_source": "llm_corrected",
+      "found_in": "transcript",
+      "category": "sightseeing",
+      "kind": "stream_walk",
+      "area_hint": "Jongno (historic centre)",
+      "day": 5,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            26
+          ],
+          "start_s": 76.64,
+          "end_s": 79.14,
+          "quote": "a naturistic stroll at the Chongachon Stream",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.85,
+        "evidence": 0.75,
+        "resolution": null,
+        "overall": 0.81,
+        "band": "medium"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Cheonggyecheon Stream",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    },
+    {
+      "id": "p17",
+      "name": {
+        "as_said": "Myeongdong market",
+        "normalized": "Myeongdong",
+        "aliases": [
+          "Myeongdong Street"
+        ]
+      },
+      "name_source": "spoken",
+      "found_in": "transcript",
+      "category": "shop",
+      "kind": "shopping_district",
+      "area_hint": "Myeongdong",
+      "day": 6,
+      "is_chain": false,
+      "mention_count": 1,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            31
+          ],
+          "start_s": 90.42,
+          "end_s": 92.34,
+          "quote": "Ended the day by exploring the Myeongdong market",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "confidence": {
+        "extraction": 0.95,
+        "evidence": 0.92,
+        "resolution": null,
+        "overall": 0.94,
+        "band": "high"
+      },
+      "resolution": {
+        "status": "pending",
+        "source": null,
+        "place_id": null,
+        "match_confidence": null,
+        "formatted_address": null,
+        "location": null,
+        "location_expires_at": null,
+        "candidates": [],
+        "query": {
+          "text_query": "Myeongdong",
+          "location_bias": {
+            "center": {
+              "lat": 37.5665,
+              "lng": 126.978
+            },
+            "radius_m": 80000
+          },
+          "included_type": null,
+          "language": "en"
+        },
+        "resolved_at": null,
+        "note": "PLACEHOLDER: not looked up (no Google Places key). place_id and coordinates to be filled by the resolver."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "place_id": "p1",
+      "text": "Rent a hanbok for free palace entry and cute pictures",
+      "kind": "rental_experience",
+      "day": 1,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            2
+          ],
+          "start_s": 4.34,
+          "end_s": 8.94,
+          "quote": "rent a handbook dress for free entry and cute pictures",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a2",
+      "place_id": "p2",
+      "text": "Walk through the traditional hanok houses",
+      "kind": "walk",
+      "day": 1,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            3
+          ],
+          "start_s": 9.26,
+          "end_s": 13.06,
+          "quote": "which is a group of traditional Korean houses called Hanok",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a3",
+      "place_id": "p3",
+      "text": "Shop for souvenirs; visit the tea houses and small cafes",
+      "kind": "shopping",
+      "day": 1,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            4
+          ],
+          "start_s": 13.34,
+          "end_s": 16.72,
+          "quote": "It's the best place to shop your souvenirs",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            5
+          ],
+          "start_s": 16.98,
+          "end_s": 19.7,
+          "quote": "It has cute tea houses, small cafes and fun activities",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a4",
+      "place_id": "p4",
+      "text": "Alpaca World tour",
+      "kind": "animal_experience",
+      "day": 2,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            7
+          ],
+          "start_s": 22.96,
+          "end_s": 27.12,
+          "quote": "Our trip started with Alpaca World Tour",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a5",
+      "place_id": "p5",
+      "text": "Ride the rail bike",
+      "kind": "rail_bike",
+      "day": 2,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            7,
+            8
+          ],
+          "start_s": 22.96,
+          "end_s": 30.7,
+          "quote": "where we rode the rail bike across scenic beauty",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a6",
+      "place_id": "p6",
+      "text": "Stroll around Nami Island",
+      "kind": "walk",
+      "day": 2,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            8
+          ],
+          "start_s": 27.12,
+          "end_s": 30.7,
+          "quote": "taking a stroll at the Nami island",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a7",
+      "place_id": "p6",
+      "text": "Add ziplining and a motorboat ride to reach the island",
+      "kind": "zipline",
+      "day": 2,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            9
+          ],
+          "start_s": 31.0,
+          "end_s": 34.36,
+          "quote": "We made it more fun by adding ziplining and motorboat as a way to reach the island",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a8",
+      "place_id": "p7",
+      "text": "Book the observatory ticket for a panoramic view of the city (ground entry is free)",
+      "kind": "viewpoint",
+      "day": 3,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.88,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            11,
+            12
+          ],
+          "start_s": 36.86,
+          "end_s": 41.12,
+          "quote": "The entry is free while you can still book the ticket for observatory to get the panoramic view of the city",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a9",
+      "place_id": "p7",
+      "text": "Do the downhill hike for the nature views",
+      "kind": "hike",
+      "day": 3,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            13
+          ],
+          "start_s": 41.52,
+          "end_s": 45.42,
+          "quote": "We suggest doing a downhill hike to get the most beautiful naturistic view",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a10",
+      "place_id": "p8",
+      "text": "Stop at the rain-themed dessert cafe (creator calls it 'quite skippable')",
+      "kind": "cafe",
+      "day": 3,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            16
+          ],
+          "start_s": 50.5,
+          "end_s": 51.52,
+          "quote": "Quite skippable honestly",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a11",
+      "place_id": "p9",
+      "text": "Explore Hongdae for nightlife, shopping and dinner",
+      "kind": "nightlife",
+      "day": 3,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            17,
+            18
+          ],
+          "start_s": 51.94,
+          "end_s": 55.82,
+          "quote": "End the day we're exploring the bustling streets of Hongdae for nightlife, shopping and dinner",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a12",
+      "place_id": "p10",
+      "text": "Breakfast at Pain Perdu",
+      "kind": "breakfast",
+      "day": 4,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.8,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            19
+          ],
+          "start_s": 56.34,
+          "end_s": 58.74,
+          "quote": "Day 4 started with some breakfast at the Pain Peridou Cafe",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a13",
+      "place_id": null,
+      "text": "Stroll around the market for some shopping (market not named)",
+      "kind": "shopping",
+      "day": 4,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.5,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            20
+          ],
+          "start_s": 59.04,
+          "end_s": 60.76,
+          "quote": "You can stroll around the market for some shopping",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": "m1"
+    },
+    {
+      "id": "a14",
+      "place_id": "p12",
+      "text": "See the Starfield Library inside Coex Mall",
+      "kind": "sightseeing",
+      "day": 4,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            21
+          ],
+          "start_s": 61.12,
+          "end_s": 64.46,
+          "quote": "for the very famous Taffy Library",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a15",
+      "place_id": "p13",
+      "text": "Take pictures with the Gangnam Style statue",
+      "kind": "photo_stop",
+      "day": 4,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.92,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            22
+          ],
+          "start_s": 65.06,
+          "end_s": 67.72,
+          "quote": "Also get pictures clicked by the famous Gangnam style statue",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a16",
+      "place_id": "p14",
+      "text": "Dessert at Workshop by Baskin-Robbins",
+      "kind": "dessert",
+      "day": 4,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.82,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            23
+          ],
+          "start_s": 68.08,
+          "end_s": 70.58,
+          "quote": "Next we went to the Baskin-Jobbins workshop for cute dessert",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a17",
+      "place_id": "p15",
+      "text": "Lunch in Ikseon-dong; aesthetic cafes and shopping",
+      "kind": "lunch",
+      "day": 5,
+      "time_of_day": "afternoon",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            24
+          ],
+          "start_s": 70.94,
+          "end_s": 74.3,
+          "quote": "Day 5 started in the afternoon with some lunch in the Exiondong Market",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            25
+          ],
+          "start_s": 74.58,
+          "end_s": 76.28,
+          "quote": "Great place for aesthetic cafes and shopping",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a18",
+      "place_id": "p16",
+      "text": "Stroll along Cheonggyecheon Stream, then dinner",
+      "kind": "walk",
+      "day": 5,
+      "time_of_day": "evening",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.88,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            26,
+            27
+          ],
+          "start_s": 76.64,
+          "end_s": 81.28,
+          "quote": "a naturistic stroll at the Chongachon Stream which is built right in the middle of the busy streets",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            28
+          ],
+          "start_s": 81.42,
+          "end_s": 84.64,
+          "quote": "Spent a relaxable evening there, grab some dinner",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    },
+    {
+      "id": "a19",
+      "place_id": null,
+      "text": "Breakfast at a bakery and yogurt bowl place (not named)",
+      "kind": "breakfast",
+      "day": 6,
+      "time_of_day": "morning",
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.5,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            29
+          ],
+          "start_s": 84.64,
+          "end_s": 87.6,
+          "quote": "Day 6 started with breakfast at a bakery and yogurt bowl place",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": "m2"
+    },
+    {
+      "id": "a20",
+      "place_id": null,
+      "text": "Explore the perfume stores nearby (not named)",
+      "kind": "shopping",
+      "day": 6,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.5,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            30
+          ],
+          "start_s": 87.86,
+          "end_s": 90.1,
+          "quote": "From there, we went to explore the perfume stores nearby",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": "m3"
+    },
+    {
+      "id": "a21",
+      "place_id": "p17",
+      "text": "Shopping in Myeongdong",
+      "kind": "shopping",
+      "day": 6,
+      "time_of_day": null,
+      "duration_minutes": null,
+      "cost": null,
+      "confidence": 0.92,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            31
+          ],
+          "start_s": 90.42,
+          "end_s": 92.34,
+          "quote": "Ended the day by exploring the Myeongdong market",
+          "verified": true,
+          "match_score": 1.0
+        },
+        {
+          "source": "transcript",
+          "segment_ids": [
+            32
+          ],
+          "start_s": 92.52,
+          "end_s": 95.14,
+          "quote": "Shopped our hearts out because today was all about shopping",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "found_in": "transcript",
+      "unresolved_mention_id": null
+    }
+  ],
+  "itinerary": {
+    "structure": "explicit_days",
+    "days_count": 6,
+    "days": [
+      {
+        "day": 1,
+        "title": "Palaces, hanok village and Insadong",
+        "area_label": "Jongno (historic centre)",
+        "summary": "Gyeongbokgung Palace in a hanbok, Bukchon Hanok Village, then Insadong for souvenirs.",
+        "blocks": [
+          {
+            "id": "b1",
+            "order": 1,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p1",
+            "activity_ids": [
+              "a1"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  2
+                ],
+                "start_s": 4.34,
+                "end_s": 8.94,
+                "quote": "Day 1 start by visiting Byungbukong Palace",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b2",
+            "order": 2,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p2",
+            "activity_ids": [
+              "a2"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  3
+                ],
+                "start_s": 9.26,
+                "end_s": 13.06,
+                "quote": "Next, visit Bakchan Hanok Village",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b3",
+            "order": 3,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p3",
+            "activity_ids": [
+              "a3"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  4
+                ],
+                "start_s": 13.34,
+                "end_s": 16.72,
+                "quote": "Now head towards Insarong Market",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Nami Island day tour",
+        "area_label": "Gapyeong / Hongcheon (outside Seoul)",
+        "summary": "A full-day booked tour: Alpaca World, rail bike at Rail Park, then a stroll on Nami Island, with optional zipline and motorboat.",
+        "blocks": [
+          {
+            "id": "b4",
+            "order": 1,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p4",
+            "activity_ids": [
+              "a4"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  7
+                ],
+                "start_s": 22.96,
+                "end_s": 27.12,
+                "quote": "Our trip started with Alpaca World Tour",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b5",
+            "order": 2,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p5",
+            "activity_ids": [
+              "a5"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  7
+                ],
+                "start_s": 22.96,
+                "end_s": 27.12,
+                "quote": "then Rail Park Activity where we rode the rail bike",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b6",
+            "order": 3,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p6",
+            "activity_ids": [
+              "a6",
+              "a7"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  8
+                ],
+                "start_s": 27.12,
+                "end_s": 30.7,
+                "quote": "ended our tour by taking a stroll at the Nami island",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "N Seoul Tower, rain cafe and Hongdae",
+        "area_label": "Namsan → Hongdae",
+        "summary": "N Seoul Tower and a downhill hike, a rain-themed dessert cafe, then Hongdae in the evening.",
+        "blocks": [
+          {
+            "id": "b7",
+            "order": 1,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p7",
+            "activity_ids": [
+              "a8",
+              "a9"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  10
+                ],
+                "start_s": 34.92,
+                "end_s": 36.56,
+                "quote": "Day 3 started at the Enseul Tower",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b8",
+            "order": 2,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p8",
+            "activity_ids": [
+              "a10"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  14
+                ],
+                "start_s": 45.7,
+                "end_s": 48.38,
+                "quote": "From there we went to the Range Report Cafe",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b9",
+            "order": 3,
+            "time_of_day": "evening",
+            "time_hint": null,
+            "place_id": "p9",
+            "activity_ids": [
+              "a11"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  17
+                ],
+                "start_s": 51.94,
+                "end_s": 54.28,
+                "quote": "End the day we're exploring the bustling streets of Hongdae",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Yeonnam breakfast and Gangnam (Coex)",
+        "area_label": "Yeonnam-dong → Gangnam",
+        "summary": "Breakfast at Pain Perdu and a market stroll, then Coex Mall, the Starfield Library, the Gangnam Style statue and dessert.",
+        "blocks": [
+          {
+            "id": "b10",
+            "order": 1,
+            "time_of_day": "morning",
+            "time_hint": null,
+            "place_id": "p10",
+            "activity_ids": [
+              "a12"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  19
+                ],
+                "start_s": 56.34,
+                "end_s": 58.74,
+                "quote": "Day 4 started with some breakfast at the Pain Peridou Cafe",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b11",
+            "order": 2,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": null,
+            "activity_ids": [
+              "a13"
+            ],
+            "note": "Market not named in the reel.",
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  20
+                ],
+                "start_s": 59.04,
+                "end_s": 60.76,
+                "quote": "You can stroll around the market for some shopping",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": "m1"
+          },
+          {
+            "id": "b12",
+            "order": 3,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p11",
+            "activity_ids": [
+              "a14"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  21
+                ],
+                "start_s": 61.12,
+                "end_s": 64.46,
+                "quote": "Next stop is Gangnam Coex Mall",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b13",
+            "order": 4,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p13",
+            "activity_ids": [
+              "a15"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  22
+                ],
+                "start_s": 65.06,
+                "end_s": 67.72,
+                "quote": "Also get pictures clicked by the famous Gangnam style statue",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b14",
+            "order": 5,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p14",
+            "activity_ids": [
+              "a16"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  23
+                ],
+                "start_s": 68.08,
+                "end_s": 70.58,
+                "quote": "Next we went to the Baskin-Jobbins workshop for cute dessert",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Ikseon-dong lunch and Cheonggyecheon",
+        "area_label": "Jongno (historic centre)",
+        "summary": "Afternoon lunch, cafes and shopping in Ikseon-dong, then an evening stroll and dinner at Cheonggyecheon Stream.",
+        "blocks": [
+          {
+            "id": "b15",
+            "order": 1,
+            "time_of_day": "afternoon",
+            "time_hint": null,
+            "place_id": "p15",
+            "activity_ids": [
+              "a17"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  24
+                ],
+                "start_s": 70.94,
+                "end_s": 74.3,
+                "quote": "Day 5 started in the afternoon with some lunch in the Exiondong Market",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          },
+          {
+            "id": "b16",
+            "order": 2,
+            "time_of_day": "evening",
+            "time_hint": null,
+            "place_id": "p16",
+            "activity_ids": [
+              "a18"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  26
+                ],
+                "start_s": 76.64,
+                "end_s": 79.14,
+                "quote": "Next we went for a naturistic stroll at the Chongachon Stream",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Shopping day: bakery breakfast to Myeongdong",
+        "area_label": "Myeongdong (start area not stated)",
+        "summary": "Breakfast at a bakery and yogurt bowl place, perfume stores nearby, and Myeongdong for shopping.",
+        "blocks": [
+          {
+            "id": "b17",
+            "order": 1,
+            "time_of_day": "morning",
+            "time_hint": null,
+            "place_id": null,
+            "activity_ids": [
+              "a19"
+            ],
+            "note": "Bakery / yogurt bowl place not named.",
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  29
+                ],
+                "start_s": 84.64,
+                "end_s": 87.6,
+                "quote": "Day 6 started with breakfast at a bakery and yogurt bowl place",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": "m2"
+          },
+          {
+            "id": "b18",
+            "order": 2,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": null,
+            "activity_ids": [
+              "a20"
+            ],
+            "note": "Perfume stores not named.",
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  30
+                ],
+                "start_s": 87.86,
+                "end_s": 90.1,
+                "quote": "we went to explore the perfume stores nearby",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": "m3"
+          },
+          {
+            "id": "b19",
+            "order": 3,
+            "time_of_day": null,
+            "time_hint": null,
+            "place_id": "p17",
+            "activity_ids": [
+              "a21"
+            ],
+            "note": null,
+            "basis": "stated",
+            "evidence": [
+              {
+                "source": "transcript",
+                "segment_ids": [
+                  31
+                ],
+                "start_s": 90.42,
+                "end_s": 92.34,
+                "quote": "Ended the day by exploring the Myeongdong market",
+                "verified": true,
+                "match_score": 1.0
+              }
+            ],
+            "unresolved_mention_id": null
+          }
+        ]
+      }
+    ]
+  },
+  "commutes": [
+    {
+      "id": "c1",
+      "from": {
+        "place_id": null,
+        "text": null
+      },
+      "to": {
+        "place_id": "p6",
+        "text": "Nami Island"
+      },
+      "kind": "between_places",
+      "mode": "zipline",
+      "duration_minutes": null,
+      "duration_text": null,
+      "distance_m": null,
+      "cost": null,
+      "day": 2,
+      "note": "Added ziplining and a motorboat as the way to reach Nami Island. mode=zipline is the first of the two; use boat for the motorboat leg if they are split.",
+      "source": "reel",
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            9
+          ],
+          "start_s": 31.0,
+          "end_s": 34.36,
+          "quote": "We made it more fun by adding ziplining and motorboat as a way to reach the island",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t1",
+      "scope": "place",
+      "place_id": "p1",
+      "day": 1,
+      "category": "money",
+      "text": "Rent a hanbok for free entry to the palace.",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            2
+          ],
+          "start_s": 4.34,
+          "end_s": 8.94,
+          "quote": "rent a handbook dress for free entry",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "scope": "place",
+      "place_id": "p6",
+      "day": 2,
+      "category": "booking",
+      "text": "The Nami Island tour was booked through Klook.",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "We booked the Nami island tour throug @klooktravel",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "scope": "trip",
+      "place_id": null,
+      "day": null,
+      "category": "planning",
+      "text": "Plan each day around places that are near each other.",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "We planned the itinerary keeping in mind the areas nearby each other",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "scope": "trip",
+      "place_id": null,
+      "day": null,
+      "category": "packing",
+      "text": "Expect about 15,000 steps of walking a day, so pack the most comfortable shoes.",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "caption",
+          "segment_ids": [],
+          "start_s": null,
+          "end_s": null,
+          "quote": "Each day we walked approx 15k steps so keep pack the most comfortable shoes",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "scope": "place",
+      "place_id": "p7",
+      "day": 3,
+      "category": "money",
+      "text": "Entry to N Seoul Tower is free; the observatory is a separate ticket.",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            11
+          ],
+          "start_s": 36.86,
+          "end_s": 39.46,
+          "quote": "The entry is free while you can still book the ticket for observatory",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "scope": "place",
+      "place_id": "p7",
+      "day": 3,
+      "category": "photo",
+      "text": "Do the downhill hike from N Seoul Tower for the best nature views.",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            13
+          ],
+          "start_s": 41.52,
+          "end_s": 45.42,
+          "quote": "We suggest doing a downhill hike to get the most beautiful naturistic view",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "scope": "place",
+      "place_id": "p8",
+      "day": 3,
+      "category": "other",
+      "text": "The creator found Rain Report 'quite skippable'.",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            16
+          ],
+          "start_s": 50.5,
+          "end_s": 51.52,
+          "quote": "Quite skippable honestly",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    }
+  ],
+  "costs": [
+    {
+      "id": "k1",
+      "scope": "place",
+      "place_id": "p1",
+      "activity_id": "a1",
+      "item": "Palace entry when wearing a rented hanbok",
+      "money": {
+        "amount": 0,
+        "currency": null,
+        "unit": "unspecified",
+        "qualifier": "free",
+        "raw_text": "free entry"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            2
+          ],
+          "start_s": 4.34,
+          "end_s": 8.94,
+          "quote": "for free entry",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "scope": "place",
+      "place_id": "p7",
+      "activity_id": null,
+      "item": "N Seoul Tower entry (observatory ticket extra)",
+      "money": {
+        "amount": 0,
+        "currency": null,
+        "unit": "unspecified",
+        "qualifier": "free",
+        "raw_text": "The entry is free"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            11
+          ],
+          "start_s": 36.86,
+          "end_s": 39.46,
+          "quote": "The entry is free",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ]
+    }
+  ],
+  "best_time": null,
+  "groupings": {
+    "by_day": [
+      {
+        "day": 1,
+        "place_ids": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "day": 2,
+        "place_ids": [
+          "p4",
+          "p5",
+          "p6"
+        ]
+      },
+      {
+        "day": 3,
+        "place_ids": [
+          "p7",
+          "p8",
+          "p9"
+        ]
+      },
+      {
+        "day": 4,
+        "place_ids": [
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14"
+        ]
+      },
+      {
+        "day": 5,
+        "place_ids": [
+          "p15",
+          "p16"
+        ]
+      },
+      {
+        "day": 6,
+        "place_ids": [
+          "p17"
+        ]
+      }
+    ],
+    "by_area": [
+      {
+        "area_key": "jongno_historic",
+        "label": "Jongno (Gyeongbokgung, Bukchon, Insadong, Ikseon-dong, Cheonggyecheon)",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p1",
+          "p2",
+          "p3",
+          "p15",
+          "p16"
+        ]
+      },
+      {
+        "area_key": "nami_day_trip",
+        "label": "Nami Island day trip (Gapyeong / Hongcheon)",
+        "basis": "reel_stated",
+        "place_ids": [
+          "p4",
+          "p5",
+          "p6"
+        ]
+      },
+      {
+        "area_key": "namsan",
+        "label": "Namsan",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p7"
+        ]
+      },
+      {
+        "area_key": "hongdae_yeonnam",
+        "label": "Hongdae / Yeonnam-dong",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p9",
+          "p10"
+        ]
+      },
+      {
+        "area_key": "gangnam_coex",
+        "label": "Gangnam (Coex)",
+        "basis": "reel_stated",
+        "place_ids": [
+          "p11",
+          "p12",
+          "p13",
+          "p14"
+        ]
+      },
+      {
+        "area_key": "rain_report",
+        "label": "Rain Report (branch not stated)",
+        "basis": "spatial_cluster",
+        "place_ids": [
+          "p8"
+        ]
+      },
+      {
+        "area_key": "myeongdong",
+        "label": "Myeongdong",
+        "basis": "reel_stated",
+        "place_ids": [
+          "p17"
+        ]
+      }
+    ],
+    "by_category": [
+      {
+        "category": "food",
+        "place_ids": [
+          "p8",
+          "p10",
+          "p14",
+          "p15"
+        ]
+      },
+      {
+        "category": "activity",
+        "place_ids": [
+          "p4",
+          "p5",
+          "p9"
+        ]
+      },
+      {
+        "category": "sightseeing",
+        "place_ids": [
+          "p1",
+          "p2",
+          "p6",
+          "p7",
+          "p12",
+          "p13",
+          "p16"
+        ]
+      },
+      {
+        "category": "shop",
+        "place_ids": [
+          "p3",
+          "p11",
+          "p17"
+        ]
+      }
+    ]
+  },
+  "unresolved_mentions": [
+    {
+      "id": "m1",
+      "raw_text": "the market",
+      "reason": "too_generic",
+      "hint": "Day 4, after breakfast at Pain Perdu (Yeonnam-dong). Could be the nearby Yeonnam/Hongdae streets, but the reel does not name it.",
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            20
+          ],
+          "start_s": 59.04,
+          "end_s": 60.76,
+          "quote": "You can stroll around the market for some shopping",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "day": 4,
+      "activity_ids": [
+        "a13"
+      ],
+      "block_ids": [
+        "b11"
+      ]
+    },
+    {
+      "id": "m2",
+      "raw_text": "a bakery and yogurt bowl place",
+      "reason": "too_generic",
+      "hint": "Day 6 breakfast. No name given in audio or caption.",
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            29
+          ],
+          "start_s": 84.64,
+          "end_s": 87.6,
+          "quote": "Day 6 started with breakfast at a bakery and yogurt bowl place",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "day": 6,
+      "activity_ids": [
+        "a19"
+      ],
+      "block_ids": [
+        "b17"
+      ]
+    },
+    {
+      "id": "m3",
+      "raw_text": "the perfume stores nearby",
+      "reason": "too_generic",
+      "hint": "Day 6, near the breakfast place. No store name given.",
+      "evidence": [
+        {
+          "source": "transcript",
+          "segment_ids": [
+            30
+          ],
+          "start_s": 87.86,
+          "end_s": 90.1,
+          "quote": "we went to explore the perfume stores nearby",
+          "verified": true,
+          "match_score": 1.0
+        }
+      ],
+      "day": 6,
+      "activity_ids": [
+        "a20"
+      ],
+      "block_ids": [
+        "b18"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "caption_day_map_mismatch",
+      "severity": "warn",
+      "message": "The caption splits an 8-day South Korea trip as Days 1-4 Seoul, Days 5-6 Busan, Days 7-8 Seoul, but the audio narrates six 'Day 1'...'Day 6' Seoul days. See day_map: reel Days 5-6 are proposed as trip Days 7-8, and trip Days 5-6 (Busan) are caption-only. day_map.needs_input asks the user to confirm. Itinerary days stay numbered as in the audio (reel_day).",
+      "ref": "day_map"
+    },
+    {
+      "code": "stt_terms_corrected_from_knowledge",
+      "severity": "warn",
+      "message": "The caption names no places, so garbled names were repaired from general knowledge and checked on the web: 'Byungbukong' → Gyeongbokgung, 'Bakchan' → Bukchon, 'Insarong' → Insadong, 'Enseul Tower' → N Seoul Tower, 'Range Report' → Rain Report, 'Pain Peridou' → Pain Perdu, 'Taffy Library' → Starfield Library, 'Baskin-Jobbins workshop' → Workshop by Baskin-Robbins, 'Exiondong' → Ikseon-dong, 'Chongachon' → Cheonggyecheon. 'Rail Park' → Gapyeong Rail Park is a likely guess. Show these with 'confirm' chips.",
+      "ref": "p1,p2,p3,p5,p7,p8,p10,p12,p14,p15,p16"
+    },
+    {
+      "code": "llm_extraction_manual",
+      "severity": "info",
+      "message": "No Gemini key: the LLM extraction step was done by hand from the caption, transcript and free place extraction. Usage for extracting is therefore 0 and not representative.",
+      "ref": "usage"
+    },
+    {
+      "code": "places_not_resolved",
+      "severity": "info",
+      "message": "No Google Places key: every resolution is 'pending' with place_id null. Resolver queries are filled in.",
+      "ref": "places"
+    },
+    {
+      "code": "ambiguous_branch",
+      "severity": "warn",
+      "message": "Rain Report has more than one Seoul branch; the reel does not say which.",
+      "ref": "p8"
+    },
+    {
+      "code": "ocr_not_run",
+      "severity": "info",
+      "message": "On-screen text was not read. Day labels or place names shown on screen (e.g. the Day 5/6 city) could settle the caption/audio day mismatch.",
+      "ref": "inputs_used.ocr"
+    },
+    {
+      "code": "thumbnail_url_expires",
+      "severity": "info",
+      "message": "The Instagram CDN thumbnail_url is signed and expires at 2026-12-15T11:04:51+05:30 (source.thumbnail_expires_at). No stored copy yet: source.thumbnail_storage_path is null.",
+      "ref": "source.thumbnail_url"
+    }
+  ],
+  "needs_input": null,
+  "usage": {
+    "stages": [
+      {
+        "stage": "fetching",
+        "provider": "yt-dlp",
+        "model": null,
+        "version": null,
+        "duration_ms": 9230,
+        "audio_seconds": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "requests": 1,
+        "cost_usd": 0.0,
+        "cost_basis": "self_hosted_unpriced"
+      },
+      {
+        "stage": "transcribing",
+        "provider": "faster-whisper",
+        "model": "large-v3-turbo",
+        "version": "1.2.1",
+        "duration_ms": 26490,
+        "audio_seconds": 100.06,
+        "input_tokens": null,
+        "output_tokens": null,
+        "requests": 1,
+        "cost_usd": 0.0,
+        "cost_basis": "self_hosted_unpriced"
+      },
+      {
+        "stage": "extracting",
+        "provider": "manual",
+        "model": null,
+        "version": null,
+        "duration_ms": 0,
+        "audio_seconds": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "requests": 0,
+        "cost_usd": 0.0,
+        "cost_basis": "manual"
+      }
+    ],
+    "totals": {
+      "duration_ms": 35750,
+      "cost_usd": 0.0,
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    "cache": {
+      "hit": false,
+      "key": "instagram:DXi265iTnDH:reel_extraction/1.0:extract-v1-draft",
+      "source_job_id": null
+    }
+  },
+  "versions": {
+    "schema": "reel_extraction/1.1",
+    "prompt": "extract-v1-draft",
+    "extractor": "0.0.0-prototype",
+    "stt": {
+      "engine": "local_whisper",
+      "model": "large-v3-turbo"
+    },
+    "llm": {
+      "provider": "manual",
+      "model": "none"
+    },
+    "resolver": null
+  }
+}

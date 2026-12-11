@@ -1,0 +1,14 @@
+{
+  "code": "no_speech",
+  "message": "VAD found 2.1 s of speech in 58 s; transcript has 4 words",
+  "user_message": "This reel looks like music only. Paste the caption or upload a screen recording and we'll read the on-screen text.",
+  "stage": "transcribing",
+  "retryable": false,
+  "retry_after_s": null,
+  "needs_user_action": "upload_screen_recording",
+  "details": {
+    "speech_ratio": 0.04,
+    "word_count": 4
+  },
+  "trace_id": "abc123"
+}
